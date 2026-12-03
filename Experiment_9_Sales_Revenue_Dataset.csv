@@ -1,0 +1,913 @@
+Order_ID,Order_Date,Year,Month,Month_Number,State,Country,Region,Gender,Age,Product_Category,Revenue,Profit,Profitability
+ORD01012,2025-01-01,2025,January,1,Himachal Pradesh,India,North,Female,56,Electronics,47207.48,8144.91,Profitable
+ORD01005,2025-01-02,2025,January,1,Haryana,India,North,Female,48,Sports,30615.21,1101.89,Profitable
+ORD01013,2025-01-02,2025,January,1,Karnataka,India,South,Female,55,Groceries,21971.24,2861.67,Profitable
+ORD01031,2025-01-02,2025,January,1,Maharashtra,India,West,Female,64,Electronics,52136.76,11699.67,Profitable
+ORD01019,2025-01-03,2025,January,1,Andhra Pradesh,India,South,Female,57,Clothing,12333.59,-1356.78,Non-Profitable
+ORD01027,2025-01-03,2025,January,1,Bihar,India,East,Male,38,Groceries,19305.77,2644.95,Profitable
+ORD01026,2025-01-05,2025,January,1,Odisha,India,East,Female,44,Groceries,24224.38,5177.93,Profitable
+ORD01001,2025-01-06,2025,January,1,Delhi,India,North,Male,39,Sports,43680.47,8161.34,Profitable
+ORD01035,2025-01-07,2025,January,1,Goa,India,West,Female,23,Furniture,37420.71,140.06,Profitable
+ORD01004,2025-01-07,2025,January,1,Punjab,India,North,Male,39,Furniture,32761.56,-3011.46,Non-Profitable
+ORD01021,2025-01-07,2025,January,1,Telangana,India,South,Female,51,Electronics,35869.41,1709.15,Profitable
+ORD01037,2025-01-09,2025,January,1,Madhya Pradesh,India,West,Female,19,Clothing,23213.61,1002.96,Profitable
+ORD01038,2025-01-09,2025,January,1,Madhya Pradesh,India,West,Male,64,Sports,36401.11,291.35,Profitable
+ORD01022,2025-01-10,2025,January,1,Telangana,India,South,Female,47,Groceries,8657.7,-589.39,Non-Profitable
+ORD01007,2025-01-10,2025,January,1,Uttar Pradesh,India,North,Male,25,Electronics,45986.22,9551.12,Profitable
+ORD01003,2025-01-11,2025,January,1,Punjab,India,North,Male,35,Furniture,47499.89,7756.76,Profitable
+ORD01008,2025-01-11,2025,January,1,Uttar Pradesh,India,North,Male,61,Clothing,22486.72,-823.75,Non-Profitable
+ORD01028,2025-01-12,2025,January,1,Bihar,India,East,Male,54,Electronics,14003.91,1363.36,Profitable
+ORD01016,2025-01-12,2025,January,1,Tamil Nadu,India,South,Female,34,Electronics,27137.18,1621.52,Profitable
+ORD01020,2025-01-13,2025,January,1,Andhra Pradesh,India,South,Female,51,Groceries,9309.28,935.21,Profitable
+ORD01032,2025-01-14,2025,January,1,Maharashtra,India,West,Female,50,Furniture,74303.79,9775.43,Profitable
+ORD01030,2025-01-16,2025,January,1,Jharkhand,India,East,Female,65,Home Appliances,23513.71,3291.99,Profitable
+ORD01018,2025-01-16,2025,January,1,Kerala,India,South,Female,24,Groceries,22664.62,3905.07,Profitable
+ORD01011,2025-01-18,2025,January,1,Himachal Pradesh,India,North,Male,36,Sports,16663.34,3004.37,Profitable
+ORD01014,2025-01-19,2025,January,1,Karnataka,India,South,Female,39,Electronics,46392.27,5970.87,Profitable
+ORD01010,2025-01-19,2025,January,1,Rajasthan,India,North,Female,48,Sports,17377.29,4278.19,Profitable
+ORD01025,2025-01-20,2025,January,1,Odisha,India,East,Female,61,Electronics,32454.83,-1004.81,Non-Profitable
+ORD01024,2025-01-20,2025,January,1,West Bengal,India,East,Male,30,Sports,21446.04,-4.58,Non-Profitable
+ORD01002,2025-01-21,2025,January,1,Delhi,India,North,Female,53,Home Appliances,52235.48,-3323.74,Non-Profitable
+ORD01036,2025-01-21,2025,January,1,Goa,India,West,Male,63,Groceries,8161.04,2309.94,Profitable
+ORD01023,2025-01-21,2025,January,1,West Bengal,India,East,Female,61,Home Appliances,36903.89,-111.35,Non-Profitable
+ORD01006,2025-01-22,2025,January,1,Haryana,India,North,Male,50,Home Appliances,17736.54,1513.94,Profitable
+ORD01029,2025-01-22,2025,January,1,Jharkhand,India,East,Male,24,Clothing,10550.45,1461.91,Profitable
+ORD01015,2025-01-22,2025,January,1,Tamil Nadu,India,South,Male,48,Sports,30676.64,3866.83,Profitable
+ORD01033,2025-01-23,2025,January,1,Gujarat,India,West,Male,30,Furniture,28237.56,3080.6,Profitable
+ORD01034,2025-01-23,2025,January,1,Gujarat,India,West,Female,35,Electronics,61447.28,-3581.79,Non-Profitable
+ORD01017,2025-01-25,2025,January,1,Kerala,India,South,Female,29,Sports,9831.59,37.45,Profitable
+ORD01009,2025-01-26,2025,January,1,Rajasthan,India,North,Male,40,Electronics,22258.81,3889.02,Profitable
+ORD01041,2025-02-01,2025,February,2,Punjab,India,North,Female,60,Home Appliances,30040.67,571.04,Profitable
+ORD01046,2025-02-01,2025,February,2,Uttar Pradesh,India,North,Male,62,Electronics,24171.67,-1498.6,Non-Profitable
+ORD01058,2025-02-02,2025,February,2,Andhra Pradesh,India,South,Male,60,Electronics,38632.02,-2151.18,Non-Profitable
+ORD01043,2025-02-02,2025,February,2,Haryana,India,North,Female,62,Clothing,14409.22,-950.81,Non-Profitable
+ORD01044,2025-02-05,2025,February,2,Haryana,India,North,Male,53,Electronics,38852.5,10288.43,Profitable
+ORD01060,2025-02-05,2025,February,2,Telangana,India,South,Female,45,Clothing,12196.24,-1350.06,Non-Profitable
+ORD01070,2025-02-07,2025,February,2,Maharashtra,India,West,Female,47,Clothing,27835.99,1147.2,Profitable
+ORD01063,2025-02-07,2025,February,2,Odisha,India,East,Male,20,Sports,13490.5,-213.59,Non-Profitable
+ORD01055,2025-02-08,2025,February,2,Kerala,India,South,Male,47,Furniture,45162.46,6565.14,Profitable
+ORD01062,2025-02-09,2025,February,2,West Bengal,India,East,Male,57,Clothing,21801.96,5777.57,Profitable
+ORD01065,2025-02-11,2025,February,2,Bihar,India,East,Male,22,Furniture,43804.96,-4255.07,Non-Profitable
+ORD01042,2025-02-11,2025,February,2,Punjab,India,North,Male,37,Groceries,7876.31,1642.9,Profitable
+ORD01052,2025-02-12,2025,February,2,Karnataka,India,South,Female,53,Electronics,77273.88,10992.88,Profitable
+ORD01056,2025-02-12,2025,February,2,Kerala,India,South,Female,62,Clothing,25936.67,6787.52,Profitable
+ORD01069,2025-02-12,2025,February,2,Maharashtra,India,West,Male,48,Clothing,23442.66,-1371.44,Non-Profitable
+ORD01064,2025-02-12,2025,February,2,Odisha,India,East,Female,63,Groceries,6906.5,306.58,Profitable
+ORD01072,2025-02-13,2025,February,2,Gujarat,India,West,Male,59,Home Appliances,26917.34,3111.41,Profitable
+ORD01068,2025-02-14,2025,February,2,Jharkhand,India,East,Female,33,Furniture,44759.86,3743.34,Profitable
+ORD01045,2025-02-14,2025,February,2,Uttar Pradesh,India,North,Female,32,Electronics,50526.06,15542.0,Profitable
+ORD01061,2025-02-14,2025,February,2,West Bengal,India,East,Female,26,Electronics,14528.17,2035.44,Profitable
+ORD01039,2025-02-15,2025,February,2,Delhi,India,North,Male,30,Furniture,62227.52,-2960.32,Non-Profitable
+ORD01075,2025-02-17,2025,February,2,Madhya Pradesh,India,West,Male,24,Home Appliances,33665.71,-2631.24,Non-Profitable
+ORD01059,2025-02-17,2025,February,2,Telangana,India,South,Female,32,Sports,13857.76,3952.61,Profitable
+ORD01050,2025-02-18,2025,February,2,Himachal Pradesh,India,North,Female,42,Furniture,48642.68,293.62,Profitable
+ORD01074,2025-02-20,2025,February,2,Goa,India,West,Male,26,Clothing,13327.45,2475.06,Profitable
+ORD01067,2025-02-20,2025,February,2,Jharkhand,India,East,Male,55,Sports,27181.75,6054.96,Profitable
+ORD01073,2025-02-21,2025,February,2,Goa,India,West,Female,49,Sports,31990.44,3659.64,Profitable
+ORD01047,2025-02-21,2025,February,2,Rajasthan,India,North,Male,23,Groceries,16710.78,3099.44,Profitable
+ORD01071,2025-02-22,2025,February,2,Gujarat,India,West,Female,36,Clothing,31724.42,337.09,Profitable
+ORD01048,2025-02-22,2025,February,2,Rajasthan,India,North,Male,59,Electronics,44021.39,9031.12,Profitable
+ORD01057,2025-02-23,2025,February,2,Andhra Pradesh,India,South,Male,29,Furniture,20171.83,4200.71,Profitable
+ORD01066,2025-02-23,2025,February,2,Bihar,India,East,Male,58,Electronics,52363.2,16285.54,Profitable
+ORD01051,2025-02-23,2025,February,2,Karnataka,India,South,Female,19,Home Appliances,43987.67,6991.8,Profitable
+ORD01053,2025-02-23,2025,February,2,Tamil Nadu,India,South,Male,56,Home Appliances,35108.91,7909.89,Profitable
+ORD01054,2025-02-23,2025,February,2,Tamil Nadu,India,South,Female,31,Electronics,59560.25,-1050.53,Non-Profitable
+ORD01076,2025-02-26,2025,February,2,Madhya Pradesh,India,West,Male,43,Electronics,18271.52,5516.31,Profitable
+ORD01040,2025-02-27,2025,February,2,Delhi,India,North,Female,64,Furniture,59943.55,12551.43,Profitable
+ORD01049,2025-02-27,2025,February,2,Himachal Pradesh,India,North,Female,23,Electronics,53472.91,2937.5,Profitable
+ORD01089,2025-03-01,2025,March,3,Karnataka,India,South,Female,32,Sports,32838.94,2450.38,Profitable
+ORD01114,2025-03-02,2025,March,3,Madhya Pradesh,India,West,Female,20,Electronics,53633.66,-5124.7,Non-Profitable
+ORD01099,2025-03-03,2025,March,3,West Bengal,India,East,Male,53,Electronics,22410.0,-19.41,Non-Profitable
+ORD01087,2025-03-04,2025,March,3,Himachal Pradesh,India,North,Female,23,Home Appliances,46037.97,7380.46,Profitable
+ORD01105,2025-03-04,2025,March,3,Jharkhand,India,East,Female,42,Electronics,32561.71,2886.08,Profitable
+ORD01097,2025-03-04,2025,March,3,Telangana,India,South,Male,58,Groceries,8117.92,-253.41,Non-Profitable
+ORD01084,2025-03-04,2025,March,3,Uttar Pradesh,India,North,Female,64,Electronics,62815.86,4565.32,Profitable
+ORD01095,2025-03-08,2025,March,3,Andhra Pradesh,India,South,Male,47,Electronics,51684.5,-777.17,Non-Profitable
+ORD01106,2025-03-08,2025,March,3,Jharkhand,India,East,Female,63,Electronics,27782.56,1896.92,Profitable
+ORD01108,2025-03-09,2025,March,3,Maharashtra,India,West,Female,46,Groceries,11087.71,710.68,Profitable
+ORD01085,2025-03-10,2025,March,3,Rajasthan,India,North,Female,53,Clothing,25014.37,7301.73,Profitable
+ORD01113,2025-03-11,2025,March,3,Madhya Pradesh,India,West,Female,56,Furniture,25112.43,6239.14,Profitable
+ORD01101,2025-03-11,2025,March,3,Odisha,India,East,Female,60,Electronics,47262.65,-2071.23,Non-Profitable
+ORD01086,2025-03-11,2025,March,3,Rajasthan,India,North,Male,24,Furniture,53860.26,10546.62,Profitable
+ORD01081,2025-03-14,2025,March,3,Haryana,India,North,Male,23,Home Appliances,15977.61,-1300.71,Non-Profitable
+ORD01103,2025-03-15,2025,March,3,Bihar,India,East,Male,45,Groceries,9680.09,2867.73,Profitable
+ORD01083,2025-03-15,2025,March,3,Uttar Pradesh,India,North,Male,54,Home Appliances,24047.44,967.78,Profitable
+ORD01078,2025-03-16,2025,March,3,Delhi,India,North,Male,52,Clothing,14483.85,2188.7,Profitable
+ORD01109,2025-03-16,2025,March,3,Gujarat,India,West,Female,28,Furniture,42653.32,5499.7,Profitable
+ORD01100,2025-03-17,2025,March,3,West Bengal,India,East,Male,53,Home Appliances,13411.75,2027.53,Profitable
+ORD01110,2025-03-18,2025,March,3,Gujarat,India,West,Male,46,Groceries,16099.23,3646.0,Profitable
+ORD01094,2025-03-18,2025,March,3,Kerala,India,South,Female,31,Home Appliances,12660.16,-1488.97,Non-Profitable
+ORD01091,2025-03-18,2025,March,3,Tamil Nadu,India,South,Male,31,Home Appliances,56848.8,-4159.93,Non-Profitable
+ORD01092,2025-03-18,2025,March,3,Tamil Nadu,India,South,Male,24,Groceries,10516.44,2888.81,Profitable
+ORD01104,2025-03-19,2025,March,3,Bihar,India,East,Female,43,Groceries,21358.14,6276.34,Profitable
+ORD01088,2025-03-19,2025,March,3,Himachal Pradesh,India,North,Female,19,Groceries,6603.0,527.58,Profitable
+ORD01079,2025-03-19,2025,March,3,Punjab,India,North,Female,45,Electronics,40663.92,3457.79,Profitable
+ORD01082,2025-03-21,2025,March,3,Haryana,India,North,Male,62,Clothing,28596.28,766.4,Profitable
+ORD01098,2025-03-21,2025,March,3,Telangana,India,South,Female,43,Furniture,43241.35,11004.82,Profitable
+ORD01096,2025-03-22,2025,March,3,Andhra Pradesh,India,South,Male,50,Electronics,57761.95,12691.9,Profitable
+ORD01090,2025-03-22,2025,March,3,Karnataka,India,South,Female,53,Home Appliances,21994.81,7009.64,Profitable
+ORD01093,2025-03-22,2025,March,3,Kerala,India,South,Female,29,Electronics,20003.35,4436.3,Profitable
+ORD01080,2025-03-22,2025,March,3,Punjab,India,North,Male,62,Sports,24534.31,3528.55,Profitable
+ORD01107,2025-03-23,2025,March,3,Maharashtra,India,West,Female,48,Groceries,24579.92,1471.47,Profitable
+ORD01112,2025-03-24,2025,March,3,Goa,India,West,Male,44,Groceries,27655.21,2809.73,Profitable
+ORD01077,2025-03-26,2025,March,3,Delhi,India,North,Female,46,Sports,44006.89,10115.01,Profitable
+ORD01111,2025-03-26,2025,March,3,Goa,India,West,Female,38,Furniture,38437.3,1487.11,Profitable
+ORD01102,2025-03-27,2025,March,3,Odisha,India,East,Female,36,Electronics,35185.19,7916.51,Profitable
+ORD01115,2025-04-02,2025,April,4,Delhi,India,North,Male,34,Clothing,17553.5,317.95,Profitable
+ORD01148,2025-04-03,2025,April,4,Gujarat,India,West,Male,50,Electronics,34896.7,6831.42,Profitable
+ORD01151,2025-04-03,2025,April,4,Madhya Pradesh,India,West,Female,61,Clothing,23315.59,-1419.42,Non-Profitable
+ORD01140,2025-04-03,2025,April,4,Odisha,India,East,Female,49,Sports,26564.99,6187.15,Profitable
+ORD01130,2025-04-03,2025,April,4,Tamil Nadu,India,South,Female,42,Furniture,35886.62,10178.47,Profitable
+ORD01135,2025-04-03,2025,April,4,Telangana,India,South,Female,64,Groceries,27366.0,7153.27,Profitable
+ORD01138,2025-04-04,2025,April,4,West Bengal,India,East,Male,18,Clothing,9502.45,2109.84,Profitable
+ORD01120,2025-04-05,2025,April,4,Haryana,India,North,Female,40,Furniture,18759.5,4651.87,Profitable
+ORD01152,2025-04-06,2025,April,4,Madhya Pradesh,India,West,Female,34,Electronics,13972.12,1109.99,Profitable
+ORD01131,2025-04-07,2025,April,4,Kerala,India,South,Female,26,Groceries,14167.93,-505.72,Non-Profitable
+ORD01139,2025-04-07,2025,April,4,Odisha,India,East,Male,65,Furniture,31549.98,9789.44,Profitable
+ORD01123,2025-04-07,2025,April,4,Rajasthan,India,North,Female,40,Furniture,18107.98,-731.42,Non-Profitable
+ORD01124,2025-04-07,2025,April,4,Rajasthan,India,North,Male,48,Electronics,27174.14,2600.21,Profitable
+ORD01122,2025-04-11,2025,April,4,Uttar Pradesh,India,North,Female,58,Furniture,16294.55,3460.07,Profitable
+ORD01136,2025-04-12,2025,April,4,Telangana,India,South,Female,56,Groceries,21426.95,3595.55,Profitable
+ORD01134,2025-04-13,2025,April,4,Andhra Pradesh,India,South,Male,60,Groceries,23957.35,6647.31,Profitable
+ORD01132,2025-04-13,2025,April,4,Kerala,India,South,Female,51,Home Appliances,23782.63,3408.76,Profitable
+ORD01117,2025-04-14,2025,April,4,Punjab,India,North,Female,46,Electronics,18879.93,765.86,Profitable
+ORD01149,2025-04-15,2025,April,4,Goa,India,West,Male,65,Sports,18254.11,1086.02,Profitable
+ORD01147,2025-04-15,2025,April,4,Gujarat,India,West,Male,46,Clothing,23938.54,22.1,Profitable
+ORD01129,2025-04-16,2025,April,4,Tamil Nadu,India,South,Female,46,Home Appliances,57534.18,1717.97,Profitable
+ORD01145,2025-04-17,2025,April,4,Maharashtra,India,West,Male,19,Groceries,24204.49,6633.95,Profitable
+ORD01126,2025-04-18,2025,April,4,Himachal Pradesh,India,North,Male,44,Groceries,21843.93,4711.24,Profitable
+ORD01121,2025-04-18,2025,April,4,Uttar Pradesh,India,North,Male,44,Home Appliances,49213.56,15538.76,Profitable
+ORD01142,2025-04-19,2025,April,4,Bihar,India,East,Female,62,Electronics,47439.7,10457.47,Profitable
+ORD01119,2025-04-19,2025,April,4,Haryana,India,North,Male,36,Groceries,21164.83,-2439.88,Non-Profitable
+ORD01133,2025-04-20,2025,April,4,Andhra Pradesh,India,South,Female,31,Electronics,46947.75,7458.06,Profitable
+ORD01128,2025-04-21,2025,April,4,Karnataka,India,South,Male,43,Furniture,67344.2,6876.4,Profitable
+ORD01118,2025-04-21,2025,April,4,Punjab,India,North,Male,39,Home Appliances,23923.07,4367.7,Profitable
+ORD01116,2025-04-23,2025,April,4,Delhi,India,North,Male,38,Electronics,70634.14,3093.43,Profitable
+ORD01125,2025-04-23,2025,April,4,Himachal Pradesh,India,North,Male,41,Groceries,8266.62,-105.7,Non-Profitable
+ORD01144,2025-04-24,2025,April,4,Jharkhand,India,East,Female,29,Groceries,6422.25,683.56,Profitable
+ORD01146,2025-04-24,2025,April,4,Maharashtra,India,West,Male,37,Clothing,29148.16,7446.53,Profitable
+ORD01143,2025-04-25,2025,April,4,Jharkhand,India,East,Male,53,Home Appliances,44002.52,-4332.31,Non-Profitable
+ORD01141,2025-04-26,2025,April,4,Bihar,India,East,Female,57,Home Appliances,12693.28,558.37,Profitable
+ORD01127,2025-04-26,2025,April,4,Karnataka,India,South,Male,35,Electronics,54713.15,1582.35,Profitable
+ORD01150,2025-04-27,2025,April,4,Goa,India,West,Female,26,Groceries,22554.61,3200.36,Profitable
+ORD01137,2025-04-27,2025,April,4,West Bengal,India,East,Female,65,Home Appliances,22991.32,4663.82,Profitable
+ORD01187,2025-05-01,2025,May,5,Goa,India,West,Female,38,Home Appliances,29878.43,-3421.48,Non-Profitable
+ORD01184,2025-05-01,2025,May,5,Maharashtra,India,West,Male,27,Sports,39978.68,-729.07,Non-Profitable
+ORD01170,2025-05-02,2025,May,5,Kerala,India,South,Male,46,Electronics,18307.05,5204.37,Profitable
+ORD01160,2025-05-03,2025,May,5,Uttar Pradesh,India,North,Female,33,Groceries,21443.59,6440.66,Profitable
+ORD01180,2025-05-05,2025,May,5,Bihar,India,East,Female,20,Groceries,16731.43,5293.5,Profitable
+ORD01175,2025-05-05,2025,May,5,West Bengal,India,East,Male,65,Groceries,13604.95,3235.12,Profitable
+ORD01155,2025-05-06,2025,May,5,Punjab,India,North,Male,61,Clothing,22503.65,4649.7,Profitable
+ORD01157,2025-05-07,2025,May,5,Haryana,India,North,Female,59,Electronics,24768.65,3146.99,Profitable
+ORD01162,2025-05-07,2025,May,5,Rajasthan,India,North,Female,20,Electronics,15069.38,1209.35,Profitable
+ORD01167,2025-05-07,2025,May,5,Tamil Nadu,India,South,Male,55,Furniture,55139.58,-300.33,Non-Profitable
+ORD01174,2025-05-07,2025,May,5,Telangana,India,South,Male,31,Sports,39634.75,3169.24,Profitable
+ORD01154,2025-05-08,2025,May,5,Delhi,India,North,Male,65,Furniture,60217.4,-997.04,Non-Profitable
+ORD01189,2025-05-08,2025,May,5,Madhya Pradesh,India,West,Female,50,Clothing,11839.95,3588.47,Profitable
+ORD01156,2025-05-09,2025,May,5,Punjab,India,North,Male,19,Groceries,11027.43,241.46,Profitable
+ORD01183,2025-05-10,2025,May,5,Maharashtra,India,West,Male,20,Clothing,37707.81,365.47,Profitable
+ORD01181,2025-05-11,2025,May,5,Jharkhand,India,East,Male,18,Electronics,56391.92,7739.29,Profitable
+ORD01177,2025-05-11,2025,May,5,Odisha,India,East,Male,21,Clothing,8486.87,275.4,Profitable
+ORD01188,2025-05-12,2025,May,5,Goa,India,West,Male,38,Furniture,14525.25,3942.86,Profitable
+ORD01158,2025-05-12,2025,May,5,Haryana,India,North,Male,48,Sports,22244.84,7066.49,Profitable
+ORD01165,2025-05-12,2025,May,5,Karnataka,India,South,Female,37,Clothing,10775.22,-761.69,Non-Profitable
+ORD01168,2025-05-13,2025,May,5,Tamil Nadu,India,South,Female,61,Clothing,33519.25,-655.93,Non-Profitable
+ORD01159,2025-05-13,2025,May,5,Uttar Pradesh,India,North,Female,57,Groceries,27226.57,6167.89,Profitable
+ORD01166,2025-05-14,2025,May,5,Karnataka,India,South,Male,23,Electronics,47540.24,1262.74,Profitable
+ORD01185,2025-05-15,2025,May,5,Gujarat,India,West,Male,30,Home Appliances,39563.9,4888.44,Profitable
+ORD01172,2025-05-16,2025,May,5,Andhra Pradesh,India,South,Male,22,Clothing,24204.98,6142.05,Profitable
+ORD01176,2025-05-17,2025,May,5,West Bengal,India,East,Female,23,Sports,14525.76,903.09,Profitable
+ORD01163,2025-05-18,2025,May,5,Himachal Pradesh,India,North,Male,33,Furniture,12818.04,-908.75,Non-Profitable
+ORD01164,2025-05-19,2025,May,5,Himachal Pradesh,India,North,Female,61,Electronics,21372.77,275.95,Profitable
+ORD01171,2025-05-20,2025,May,5,Andhra Pradesh,India,South,Male,27,Electronics,13543.68,-965.98,Non-Profitable
+ORD01186,2025-05-20,2025,May,5,Gujarat,India,West,Female,43,Groceries,21252.76,4541.84,Profitable
+ORD01178,2025-05-20,2025,May,5,Odisha,India,East,Female,49,Electronics,43695.46,8956.49,Profitable
+ORD01161,2025-05-20,2025,May,5,Rajasthan,India,North,Male,38,Furniture,12219.37,3693.93,Profitable
+ORD01179,2025-05-21,2025,May,5,Bihar,India,East,Female,60,Clothing,24306.95,-1568.97,Non-Profitable
+ORD01182,2025-05-24,2025,May,5,Jharkhand,India,East,Female,22,Home Appliances,30698.81,4714.98,Profitable
+ORD01169,2025-05-24,2025,May,5,Kerala,India,South,Female,62,Clothing,9012.37,745.67,Profitable
+ORD01190,2025-05-24,2025,May,5,Madhya Pradesh,India,West,Female,62,Electronics,52805.56,-1407.54,Non-Profitable
+ORD01173,2025-05-25,2025,May,5,Telangana,India,South,Female,58,Electronics,44499.57,-2153.46,Non-Profitable
+ORD01153,2025-05-26,2025,May,5,Delhi,India,North,Male,34,Groceries,19327.35,5837.87,Profitable
+ORD01217,2025-06-02,2025,June,6,Bihar,India,East,Female,62,Electronics,26474.29,3906.99,Profitable
+ORD01225,2025-06-02,2025,June,6,Goa,India,West,Male,40,Groceries,20005.96,2878.18,Profitable
+ORD01220,2025-06-02,2025,June,6,Jharkhand,India,East,Male,44,Clothing,17254.42,3960.94,Profitable
+ORD01201,2025-06-03,2025,June,6,Himachal Pradesh,India,North,Female,30,Furniture,12588.86,1156.36,Profitable
+ORD01203,2025-06-03,2025,June,6,Karnataka,India,South,Female,54,Clothing,45138.43,12490.82,Profitable
+ORD01215,2025-06-04,2025,June,6,Odisha,India,East,Female,63,Electronics,33624.47,10067.52,Profitable
+ORD01210,2025-06-05,2025,June,6,Andhra Pradesh,India,South,Female,47,Sports,20382.97,1588.61,Profitable
+ORD01206,2025-06-05,2025,June,6,Tamil Nadu,India,South,Male,43,Furniture,26036.15,-1287.82,Non-Profitable
+ORD01198,2025-06-05,2025,June,6,Uttar Pradesh,India,North,Female,33,Electronics,46059.02,1352.76,Profitable
+ORD01221,2025-06-06,2025,June,6,Maharashtra,India,West,Female,54,Groceries,35453.89,-948.04,Non-Profitable
+ORD01216,2025-06-06,2025,June,6,Odisha,India,East,Female,64,Furniture,20826.11,-2223.73,Non-Profitable
+ORD01200,2025-06-06,2025,June,6,Rajasthan,India,North,Male,40,Clothing,12860.74,1410.64,Profitable
+ORD01212,2025-06-07,2025,June,6,Telangana,India,South,Female,52,Furniture,22953.21,-1125.81,Non-Profitable
+ORD01213,2025-06-08,2025,June,6,West Bengal,India,East,Female,60,Home Appliances,39850.76,4294.76,Profitable
+ORD01226,2025-06-10,2025,June,6,Goa,India,West,Female,43,Home Appliances,17076.09,3045.72,Profitable
+ORD01197,2025-06-10,2025,June,6,Uttar Pradesh,India,North,Male,40,Home Appliances,19241.68,884.55,Profitable
+ORD01209,2025-06-11,2025,June,6,Andhra Pradesh,India,South,Female,23,Home Appliances,44357.83,-3363.47,Non-Profitable
+ORD01224,2025-06-11,2025,June,6,Gujarat,India,West,Female,41,Groceries,30236.01,617.69,Profitable
+ORD01191,2025-06-12,2025,June,6,Delhi,India,North,Male,53,Furniture,59258.27,2772.29,Profitable
+ORD01223,2025-06-12,2025,June,6,Gujarat,India,West,Male,20,Clothing,24195.02,-1529.77,Non-Profitable
+ORD01202,2025-06-14,2025,June,6,Himachal Pradesh,India,North,Male,50,Groceries,8224.34,-73.43,Non-Profitable
+ORD01193,2025-06-14,2025,June,6,Punjab,India,North,Male,61,Electronics,50711.26,11722.56,Profitable
+ORD01218,2025-06-15,2025,June,6,Bihar,India,East,Female,43,Clothing,12902.05,4063.96,Profitable
+ORD01228,2025-06-15,2025,June,6,Madhya Pradesh,India,West,Male,39,Home Appliances,35396.84,463.39,Profitable
+ORD01214,2025-06-15,2025,June,6,West Bengal,India,East,Female,36,Furniture,28008.7,-1737.32,Non-Profitable
+ORD01196,2025-06-16,2025,June,6,Haryana,India,North,Female,45,Groceries,14626.05,2117.57,Profitable
+ORD01199,2025-06-16,2025,June,6,Rajasthan,India,North,Male,29,Home Appliances,14104.18,2983.63,Profitable
+ORD01195,2025-06-17,2025,June,6,Haryana,India,North,Male,52,Clothing,32546.37,1745.69,Profitable
+ORD01222,2025-06-18,2025,June,6,Maharashtra,India,West,Male,31,Furniture,16881.71,5352.89,Profitable
+ORD01192,2025-06-20,2025,June,6,Delhi,India,North,Male,49,Sports,40760.09,5330.23,Profitable
+ORD01208,2025-06-21,2025,June,6,Kerala,India,South,Female,23,Clothing,29314.5,-850.18,Non-Profitable
+ORD01227,2025-06-21,2025,June,6,Madhya Pradesh,India,West,Male,19,Sports,21454.09,5850.41,Profitable
+ORD01194,2025-06-21,2025,June,6,Punjab,India,North,Female,38,Electronics,13180.89,4097.4,Profitable
+ORD01205,2025-06-21,2025,June,6,Tamil Nadu,India,South,Female,44,Clothing,12962.79,3268.58,Profitable
+ORD01211,2025-06-21,2025,June,6,Telangana,India,South,Male,52,Clothing,35313.53,9351.48,Profitable
+ORD01219,2025-06-23,2025,June,6,Jharkhand,India,East,Male,53,Sports,22022.15,-1161.32,Non-Profitable
+ORD01207,2025-06-23,2025,June,6,Kerala,India,South,Female,46,Sports,29933.34,306.95,Profitable
+ORD01204,2025-06-26,2025,June,6,Karnataka,India,South,Male,35,Home Appliances,18305.91,-1086.84,Non-Profitable
+ORD01247,2025-07-01,2025,July,7,Andhra Pradesh,India,South,Female,65,Clothing,13052.17,-682.05,Non-Profitable
+ORD01238,2025-07-01,2025,July,7,Rajasthan,India,North,Female,44,Groceries,14431.32,3824.98,Profitable
+ORD01251,2025-07-01,2025,July,7,West Bengal,India,East,Female,42,Furniture,37972.05,6348.25,Profitable
+ORD01259,2025-07-02,2025,July,7,Maharashtra,India,West,Male,57,Groceries,14653.11,-811.49,Non-Profitable
+ORD01246,2025-07-04,2025,July,7,Kerala,India,South,Male,29,Sports,31097.78,-2148.55,Non-Profitable
+ORD01265,2025-07-05,2025,July,7,Madhya Pradesh,India,West,Male,49,Electronics,32140.9,1699.74,Profitable
+ORD01261,2025-07-06,2025,July,7,Gujarat,India,West,Male,53,Clothing,17548.4,3703.15,Profitable
+ORD01253,2025-07-06,2025,July,7,Odisha,India,East,Female,33,Home Appliances,27852.88,1863.41,Profitable
+ORD01231,2025-07-07,2025,July,7,Punjab,India,North,Female,34,Groceries,14604.96,1075.25,Profitable
+ORD01249,2025-07-07,2025,July,7,Telangana,India,South,Male,55,Electronics,27111.46,7302.03,Profitable
+ORD01239,2025-07-09,2025,July,7,Himachal Pradesh,India,North,Female,39,Groceries,25925.86,6630.62,Profitable
+ORD01243,2025-07-09,2025,July,7,Tamil Nadu,India,South,Male,29,Furniture,45418.55,331.59,Profitable
+ORD01263,2025-07-10,2025,July,7,Goa,India,West,Male,54,Electronics,17447.46,-1433.62,Non-Profitable
+ORD01254,2025-07-10,2025,July,7,Odisha,India,East,Female,54,Groceries,22741.1,5597.33,Profitable
+ORD01258,2025-07-12,2025,July,7,Jharkhand,India,East,Female,22,Electronics,46659.49,-4883.9,Non-Profitable
+ORD01244,2025-07-12,2025,July,7,Tamil Nadu,India,South,Female,35,Groceries,13180.59,3151.01,Profitable
+ORD01262,2025-07-13,2025,July,7,Gujarat,India,West,Male,52,Sports,22451.58,-528.89,Non-Profitable
+ORD01245,2025-07-13,2025,July,7,Kerala,India,South,Male,26,Home Appliances,10634.89,296.68,Profitable
+ORD01230,2025-07-14,2025,July,7,Delhi,India,North,Male,46,Groceries,32899.1,2121.74,Profitable
+ORD01240,2025-07-14,2025,July,7,Himachal Pradesh,India,North,Female,51,Furniture,35835.22,967.87,Profitable
+ORD01257,2025-07-14,2025,July,7,Jharkhand,India,East,Female,25,Electronics,35932.57,-3244.42,Non-Profitable
+ORD01252,2025-07-14,2025,July,7,West Bengal,India,East,Male,19,Home Appliances,13962.81,2796.07,Profitable
+ORD01260,2025-07-15,2025,July,7,Maharashtra,India,West,Male,44,Sports,50266.87,-3980.5,Non-Profitable
+ORD01237,2025-07-15,2025,July,7,Rajasthan,India,North,Female,48,Clothing,16639.78,5149.95,Profitable
+ORD01234,2025-07-19,2025,July,7,Haryana,India,North,Male,61,Clothing,11278.63,12.04,Profitable
+ORD01232,2025-07-19,2025,July,7,Punjab,India,North,Female,33,Electronics,41353.32,7099.55,Profitable
+ORD01236,2025-07-19,2025,July,7,Uttar Pradesh,India,North,Female,44,Furniture,52418.59,7780.31,Profitable
+ORD01255,2025-07-20,2025,July,7,Bihar,India,East,Male,37,Sports,17649.91,3697.32,Profitable
+ORD01242,2025-07-21,2025,July,7,Karnataka,India,South,Male,65,Sports,43048.5,3937.53,Profitable
+ORD01235,2025-07-21,2025,July,7,Uttar Pradesh,India,North,Female,31,Electronics,45586.27,12788.95,Profitable
+ORD01264,2025-07-23,2025,July,7,Goa,India,West,Female,20,Electronics,29903.47,9442.65,Profitable
+ORD01250,2025-07-23,2025,July,7,Telangana,India,South,Male,52,Electronics,22407.48,1486.47,Profitable
+ORD01266,2025-07-24,2025,July,7,Madhya Pradesh,India,West,Male,63,Home Appliances,17647.81,-403.23,Non-Profitable
+ORD01256,2025-07-25,2025,July,7,Bihar,India,East,Male,28,Furniture,16498.78,4401.71,Profitable
+ORD01229,2025-07-25,2025,July,7,Delhi,India,North,Male,35,Home Appliances,49889.43,2862.74,Profitable
+ORD01248,2025-07-26,2025,July,7,Andhra Pradesh,India,South,Female,60,Groceries,26888.61,-2402.72,Non-Profitable
+ORD01233,2025-07-26,2025,July,7,Haryana,India,North,Male,33,Electronics,20962.43,4661.76,Profitable
+ORD01241,2025-07-26,2025,July,7,Karnataka,India,South,Female,61,Clothing,46990.55,11797.54,Profitable
+ORD01275,2025-08-03,2025,August,8,Rajasthan,India,North,Female,28,Groceries,7976.92,-230.74,Non-Profitable
+ORD01281,2025-08-03,2025,August,8,Tamil Nadu,India,South,Female,37,Electronics,33226.72,9881.76,Profitable
+ORD01303,2025-08-04,2025,August,8,Madhya Pradesh,India,West,Male,50,Electronics,28933.5,4404.68,Profitable
+ORD01276,2025-08-04,2025,August,8,Rajasthan,India,North,Female,21,Electronics,50475.56,1058.71,Profitable
+ORD01296,2025-08-05,2025,August,8,Jharkhand,India,East,Male,50,Clothing,29386.17,2894.53,Profitable
+ORD01282,2025-08-05,2025,August,8,Tamil Nadu,India,South,Male,62,Sports,46456.79,4617.87,Profitable
+ORD01272,2025-08-06,2025,August,8,Haryana,India,North,Female,18,Electronics,52000.49,8547.21,Profitable
+ORD01279,2025-08-06,2025,August,8,Karnataka,India,South,Female,23,Electronics,55652.53,-3691.64,Non-Profitable
+ORD01274,2025-08-06,2025,August,8,Uttar Pradesh,India,North,Male,34,Electronics,41305.8,-1403.82,Non-Profitable
+ORD01269,2025-08-07,2025,August,8,Punjab,India,North,Female,41,Groceries,11430.96,733.97,Profitable
+ORD01287,2025-08-08,2025,August,8,Telangana,India,South,Female,39,Clothing,26410.22,2197.33,Profitable
+ORD01284,2025-08-09,2025,August,8,Kerala,India,South,Male,49,Electronics,20757.43,-1547.58,Non-Profitable
+ORD01288,2025-08-09,2025,August,8,Telangana,India,South,Male,35,Furniture,27429.85,1277.71,Profitable
+ORD01293,2025-08-10,2025,August,8,Bihar,India,East,Male,50,Electronics,37216.86,-4031.54,Non-Profitable
+ORD01300,2025-08-10,2025,August,8,Gujarat,India,West,Male,62,Furniture,32258.51,-2190.49,Non-Profitable
+ORD01285,2025-08-12,2025,August,8,Andhra Pradesh,India,South,Female,46,Home Appliances,23961.63,1433.25,Profitable
+ORD01294,2025-08-14,2025,August,8,Bihar,India,East,Male,29,Sports,21933.0,-2579.14,Non-Profitable
+ORD01302,2025-08-15,2025,August,8,Goa,India,West,Male,63,Electronics,32806.75,6025.15,Profitable
+ORD01304,2025-08-15,2025,August,8,Madhya Pradesh,India,West,Female,64,Furniture,19287.33,-1129.57,Non-Profitable
+ORD01270,2025-08-16,2025,August,8,Punjab,India,North,Male,34,Sports,19545.47,-17.46,Non-Profitable
+ORD01291,2025-08-18,2025,August,8,Odisha,India,East,Female,46,Home Appliances,35736.56,-3461.68,Non-Profitable
+ORD01268,2025-08-20,2025,August,8,Delhi,India,North,Male,35,Sports,11556.17,-1135.25,Non-Profitable
+ORD01301,2025-08-20,2025,August,8,Goa,India,West,Female,58,Sports,16546.59,226.2,Profitable
+ORD01299,2025-08-20,2025,August,8,Gujarat,India,West,Male,41,Sports,29337.71,9157.58,Profitable
+ORD01267,2025-08-21,2025,August,8,Delhi,India,North,Male,31,Groceries,28092.81,3630.3,Profitable
+ORD01290,2025-08-21,2025,August,8,West Bengal,India,East,Female,54,Groceries,11371.71,2772.28,Profitable
+ORD01283,2025-08-22,2025,August,8,Kerala,India,South,Female,64,Furniture,25877.0,1420.93,Profitable
+ORD01271,2025-08-23,2025,August,8,Haryana,India,North,Female,33,Furniture,33138.17,5889.55,Profitable
+ORD01295,2025-08-23,2025,August,8,Jharkhand,India,East,Male,33,Sports,34199.28,1509.78,Profitable
+ORD01280,2025-08-23,2025,August,8,Karnataka,India,South,Male,22,Sports,33213.6,10579.79,Profitable
+ORD01297,2025-08-23,2025,August,8,Maharashtra,India,West,Female,64,Furniture,75884.54,19463.06,Profitable
+ORD01273,2025-08-23,2025,August,8,Uttar Pradesh,India,North,Male,60,Electronics,35733.46,3197.44,Profitable
+ORD01278,2025-08-24,2025,August,8,Himachal Pradesh,India,North,Male,56,Electronics,53566.65,-4075.05,Non-Profitable
+ORD01298,2025-08-24,2025,August,8,Maharashtra,India,West,Female,64,Groceries,21517.49,-1624.86,Non-Profitable
+ORD01289,2025-08-24,2025,August,8,West Bengal,India,East,Female,25,Electronics,44364.72,2271.59,Profitable
+ORD01292,2025-08-25,2025,August,8,Odisha,India,East,Male,22,Clothing,23890.32,-2818.29,Non-Profitable
+ORD01286,2025-08-26,2025,August,8,Andhra Pradesh,India,South,Female,36,Groceries,25858.12,1351.25,Profitable
+ORD01277,2025-08-26,2025,August,8,Himachal Pradesh,India,North,Female,20,Clothing,17674.22,-61.59,Non-Profitable
+ORD01312,2025-09-02,2025,September,9,Uttar Pradesh,India,North,Female,65,Furniture,53095.6,886.05,Profitable
+ORD01324,2025-09-03,2025,September,9,Andhra Pradesh,India,South,Male,23,Clothing,13987.31,1016.18,Profitable
+ORD01310,2025-09-04,2025,September,9,Haryana,India,North,Male,61,Sports,9876.78,2442.24,Profitable
+ORD01317,2025-09-04,2025,September,9,Karnataka,India,South,Male,36,Furniture,35167.05,1837.94,Profitable
+ORD01338,2025-09-05,2025,September,9,Gujarat,India,West,Female,56,Home Appliances,21064.73,172.41,Profitable
+ORD01321,2025-09-05,2025,September,9,Kerala,India,South,Male,20,Clothing,11958.53,-1101.8,Non-Profitable
+ORD01341,2025-09-05,2025,September,9,Madhya Pradesh,India,West,Female,24,Clothing,23084.22,4390.91,Profitable
+ORD01305,2025-09-06,2025,September,9,Delhi,India,North,Female,34,Electronics,21401.76,6352.49,Profitable
+ORD01331,2025-09-08,2025,September,9,Bihar,India,East,Male,65,Electronics,33044.18,9073.02,Profitable
+ORD01319,2025-09-08,2025,September,9,Tamil Nadu,India,South,Female,19,Groceries,11536.09,-339.61,Non-Profitable
+ORD01309,2025-09-09,2025,September,9,Haryana,India,North,Male,32,Groceries,25219.12,-2525.68,Non-Profitable
+ORD01333,2025-09-09,2025,September,9,Jharkhand,India,East,Female,48,Furniture,44706.67,7048.85,Profitable
+ORD01307,2025-09-10,2025,September,9,Punjab,India,North,Male,48,Home Appliances,26631.54,1855.52,Profitable
+ORD01315,2025-09-11,2025,September,9,Himachal Pradesh,India,North,Male,24,Home Appliances,40550.18,4869.97,Profitable
+ORD01325,2025-09-12,2025,September,9,Telangana,India,South,Male,36,Home Appliances,44352.94,5225.21,Profitable
+ORD01340,2025-09-13,2025,September,9,Goa,India,West,Female,55,Clothing,11785.3,3.64,Profitable
+ORD01335,2025-09-14,2025,September,9,Maharashtra,India,West,Male,56,Furniture,47783.69,9752.28,Profitable
+ORD01320,2025-09-14,2025,September,9,Tamil Nadu,India,South,Male,36,Electronics,67320.85,20867.09,Profitable
+ORD01328,2025-09-14,2025,September,9,West Bengal,India,East,Female,46,Electronics,35295.93,3656.83,Profitable
+ORD01337,2025-09-16,2025,September,9,Gujarat,India,West,Female,53,Groceries,29548.45,-1.83,Non-Profitable
+ORD01323,2025-09-17,2025,September,9,Andhra Pradesh,India,South,Male,56,Electronics,39672.5,10323.59,Profitable
+ORD01330,2025-09-17,2025,September,9,Odisha,India,East,Female,53,Electronics,22305.96,3581.18,Profitable
+ORD01326,2025-09-18,2025,September,9,Telangana,India,South,Female,26,Clothing,29706.36,2117.89,Profitable
+ORD01334,2025-09-19,2025,September,9,Jharkhand,India,East,Female,55,Groceries,26454.59,1142.88,Profitable
+ORD01313,2025-09-19,2025,September,9,Rajasthan,India,North,Male,31,Electronics,55112.83,-4327.14,Non-Profitable
+ORD01311,2025-09-20,2025,September,9,Uttar Pradesh,India,North,Male,43,Electronics,57182.15,7415.22,Profitable
+ORD01336,2025-09-21,2025,September,9,Maharashtra,India,West,Female,46,Electronics,27889.09,-909.83,Non-Profitable
+ORD01327,2025-09-21,2025,September,9,West Bengal,India,East,Male,52,Clothing,12386.89,3618.64,Profitable
+ORD01318,2025-09-22,2025,September,9,Karnataka,India,South,Female,45,Electronics,44831.57,12978.79,Profitable
+ORD01342,2025-09-22,2025,September,9,Madhya Pradesh,India,West,Female,29,Furniture,40420.41,9645.61,Profitable
+ORD01332,2025-09-23,2025,September,9,Bihar,India,East,Female,56,Electronics,41026.59,9188.85,Profitable
+ORD01339,2025-09-23,2025,September,9,Goa,India,West,Female,60,Furniture,40917.62,7839.38,Profitable
+ORD01314,2025-09-23,2025,September,9,Rajasthan,India,North,Male,43,Groceries,26783.0,6710.43,Profitable
+ORD01322,2025-09-25,2025,September,9,Kerala,India,South,Female,35,Groceries,17373.35,2700.43,Profitable
+ORD01329,2025-09-25,2025,September,9,Odisha,India,East,Female,65,Furniture,30056.71,2714.02,Profitable
+ORD01306,2025-09-27,2025,September,9,Delhi,India,North,Female,37,Sports,13647.19,2275.46,Profitable
+ORD01316,2025-09-27,2025,September,9,Himachal Pradesh,India,North,Male,28,Home Appliances,37098.61,3431.36,Profitable
+ORD01308,2025-09-27,2025,September,9,Punjab,India,North,Female,35,Furniture,48764.82,-4984.95,Non-Profitable
+ORD01379,2025-10-02,2025,October,10,Madhya Pradesh,India,West,Female,34,Home Appliances,39756.17,3519.63,Profitable
+ORD01373,2025-10-02,2025,October,10,Maharashtra,India,West,Female,63,Sports,52998.6,3929.21,Profitable
+ORD01369,2025-10-03,2025,October,10,Bihar,India,East,Female,58,Clothing,21674.54,-2266.04,Non-Profitable
+ORD01361,2025-10-04,2025,October,10,Andhra Pradesh,India,South,Male,42,Electronics,55467.79,-4482.99,Non-Profitable
+ORD01368,2025-10-04,2025,October,10,Odisha,India,East,Female,31,Clothing,39242.08,2232.91,Profitable
+ORD01343,2025-10-05,2025,October,10,Delhi,India,North,Female,57,Furniture,30399.06,1178.17,Profitable
+ORD01354,2025-10-06,2025,October,10,Himachal Pradesh,India,North,Female,28,Electronics,16941.18,5043.21,Profitable
+ORD01366,2025-10-06,2025,October,10,West Bengal,India,East,Female,26,Electronics,37735.57,277.32,Profitable
+ORD01346,2025-10-07,2025,October,10,Punjab,India,North,Female,61,Clothing,33414.99,9663.66,Profitable
+ORD01356,2025-10-08,2025,October,10,Karnataka,India,South,Female,64,Sports,56711.56,-3310.57,Non-Profitable
+ORD01352,2025-10-09,2025,October,10,Rajasthan,India,North,Male,25,Home Appliances,29432.02,-60.12,Non-Profitable
+ORD01357,2025-10-10,2025,October,10,Tamil Nadu,India,South,Male,57,Groceries,15663.36,23.98,Profitable
+ORD01362,2025-10-11,2025,October,10,Andhra Pradesh,India,South,Female,25,Sports,15764.71,-535.71,Non-Profitable
+ORD01344,2025-10-11,2025,October,10,Delhi,India,North,Female,34,Furniture,30409.37,6409.79,Profitable
+ORD01376,2025-10-11,2025,October,10,Gujarat,India,West,Male,59,Groceries,30843.01,8691.18,Profitable
+ORD01380,2025-10-12,2025,October,10,Madhya Pradesh,India,West,Male,46,Electronics,58828.55,293.12,Profitable
+ORD01358,2025-10-12,2025,October,10,Tamil Nadu,India,South,Male,18,Clothing,28436.71,-246.4,Non-Profitable
+ORD01364,2025-10-12,2025,October,10,Telangana,India,South,Male,25,Home Appliances,33046.6,9460.34,Profitable
+ORD01365,2025-10-12,2025,October,10,West Bengal,India,East,Male,53,Clothing,33138.14,-2550.75,Non-Profitable
+ORD01347,2025-10-13,2025,October,10,Haryana,India,North,Male,48,Furniture,51911.03,16584.8,Profitable
+ORD01349,2025-10-14,2025,October,10,Uttar Pradesh,India,North,Male,18,Electronics,41494.34,4045.63,Profitable
+ORD01350,2025-10-15,2025,October,10,Uttar Pradesh,India,North,Female,54,Groceries,29553.82,-2133.52,Non-Profitable
+ORD01360,2025-10-16,2025,October,10,Kerala,India,South,Female,45,Electronics,64901.59,-6684.64,Non-Profitable
+ORD01353,2025-10-17,2025,October,10,Himachal Pradesh,India,North,Male,63,Groceries,15228.93,1904.85,Profitable
+ORD01372,2025-10-17,2025,October,10,Jharkhand,India,East,Male,22,Clothing,33312.13,-2117.02,Non-Profitable
+ORD01367,2025-10-17,2025,October,10,Odisha,India,East,Female,61,Sports,36731.92,-108.23,Non-Profitable
+ORD01375,2025-10-19,2025,October,10,Gujarat,India,West,Female,23,Clothing,19453.13,1969.92,Profitable
+ORD01345,2025-10-19,2025,October,10,Punjab,India,North,Female,31,Clothing,13019.69,951.5,Profitable
+ORD01351,2025-10-19,2025,October,10,Rajasthan,India,North,Female,56,Clothing,36146.6,11484.59,Profitable
+ORD01355,2025-10-20,2025,October,10,Karnataka,India,South,Female,58,Clothing,43085.68,-1531.9,Non-Profitable
+ORD01363,2025-10-20,2025,October,10,Telangana,India,South,Female,41,Clothing,40989.18,6664.47,Profitable
+ORD01374,2025-10-21,2025,October,10,Maharashtra,India,West,Male,65,Furniture,77168.05,16183.32,Profitable
+ORD01370,2025-10-22,2025,October,10,Bihar,India,East,Female,38,Groceries,11930.72,3384.2,Profitable
+ORD01377,2025-10-22,2025,October,10,Goa,India,West,Male,53,Clothing,30667.18,3378.29,Profitable
+ORD01359,2025-10-23,2025,October,10,Kerala,India,South,Male,55,Sports,22236.45,5502.53,Profitable
+ORD01371,2025-10-24,2025,October,10,Jharkhand,India,East,Female,58,Sports,17090.77,-1670.86,Non-Profitable
+ORD01348,2025-10-25,2025,October,10,Haryana,India,North,Male,57,Home Appliances,46443.42,3845.97,Profitable
+ORD01378,2025-10-26,2025,October,10,Goa,India,West,Female,39,Sports,33969.32,9642.48,Profitable
+ORD01393,2025-11-01,2025,November,11,Karnataka,India,South,Female,21,Electronics,90557.05,-7916.01,Non-Profitable
+ORD01384,2025-11-02,2025,November,11,Punjab,India,North,Male,40,Furniture,28280.48,7371.14,Profitable
+ORD01389,2025-11-02,2025,November,11,Rajasthan,India,North,Male,43,Sports,25577.35,1989.77,Profitable
+ORD01402,2025-11-02,2025,November,11,Telangana,India,South,Male,47,Groceries,19879.88,1192.3,Profitable
+ORD01399,2025-11-04,2025,November,11,Andhra Pradesh,India,South,Male,28,Clothing,31019.74,8695.16,Profitable
+ORD01408,2025-11-05,2025,November,11,Bihar,India,East,Male,46,Furniture,22298.36,-1741.89,Non-Profitable
+ORD01392,2025-11-05,2025,November,11,Himachal Pradesh,India,North,Male,57,Clothing,15628.74,-1256.54,Non-Profitable
+ORD01410,2025-11-05,2025,November,11,Jharkhand,India,East,Female,64,Groceries,29941.5,-1388.07,Non-Profitable
+ORD01400,2025-11-08,2025,November,11,Andhra Pradesh,India,South,Female,29,Groceries,20400.34,3133.89,Profitable
+ORD01411,2025-11-08,2025,November,11,Maharashtra,India,West,Female,33,Groceries,34957.48,2146.17,Profitable
+ORD01415,2025-11-09,2025,November,11,Goa,India,West,Female,48,Furniture,51583.06,14984.4,Profitable
+ORD01383,2025-11-09,2025,November,11,Punjab,India,North,Male,19,Sports,16834.49,3253.16,Profitable
+ORD01382,2025-11-10,2025,November,11,Delhi,India,North,Female,27,Sports,39032.92,6625.12,Profitable
+ORD01413,2025-11-10,2025,November,11,Gujarat,India,West,Female,65,Sports,20017.36,124.76,Profitable
+ORD01385,2025-11-10,2025,November,11,Haryana,India,North,Male,37,Electronics,62394.81,-6090.51,Non-Profitable
+ORD01395,2025-11-12,2025,November,11,Tamil Nadu,India,South,Female,48,Home Appliances,43361.68,8395.25,Profitable
+ORD01396,2025-11-13,2025,November,11,Tamil Nadu,India,South,Female,26,Clothing,17840.07,4111.99,Profitable
+ORD01418,2025-11-15,2025,November,11,Madhya Pradesh,India,West,Female,48,Clothing,26886.78,2753.78,Profitable
+ORD01404,2025-11-15,2025,November,11,West Bengal,India,East,Female,40,Sports,35287.2,3102.61,Profitable
+ORD01414,2025-11-16,2025,November,11,Gujarat,India,West,Female,48,Clothing,48198.34,15217.29,Profitable
+ORD01394,2025-11-16,2025,November,11,Karnataka,India,South,Female,53,Sports,50071.31,7891.3,Profitable
+ORD01401,2025-11-17,2025,November,11,Telangana,India,South,Female,47,Groceries,11266.73,2086.12,Profitable
+ORD01391,2025-11-19,2025,November,11,Himachal Pradesh,India,North,Female,24,Groceries,30712.85,8515.84,Profitable
+ORD01397,2025-11-19,2025,November,11,Kerala,India,South,Female,25,Clothing,16744.21,4194.61,Profitable
+ORD01409,2025-11-20,2025,November,11,Jharkhand,India,East,Male,38,Electronics,53382.72,10822.02,Profitable
+ORD01406,2025-11-20,2025,November,11,Odisha,India,East,Male,65,Groceries,8499.87,908.66,Profitable
+ORD01403,2025-11-21,2025,November,11,West Bengal,India,East,Male,28,Electronics,36564.12,7564.34,Profitable
+ORD01381,2025-11-22,2025,November,11,Delhi,India,North,Male,36,Sports,55622.02,14948.59,Profitable
+ORD01387,2025-11-22,2025,November,11,Uttar Pradesh,India,North,Male,43,Electronics,58208.16,-692.22,Non-Profitable
+ORD01416,2025-11-23,2025,November,11,Goa,India,West,Female,50,Furniture,26227.82,1928.16,Profitable
+ORD01386,2025-11-24,2025,November,11,Haryana,India,North,Male,43,Clothing,32863.79,8863.7,Profitable
+ORD01398,2025-11-24,2025,November,11,Kerala,India,South,Female,49,Groceries,8645.27,1872.66,Profitable
+ORD01390,2025-11-24,2025,November,11,Rajasthan,India,North,Male,18,Electronics,55560.6,1878.39,Profitable
+ORD01412,2025-11-25,2025,November,11,Maharashtra,India,West,Male,29,Clothing,38646.17,8219.31,Profitable
+ORD01417,2025-11-26,2025,November,11,Madhya Pradesh,India,West,Female,65,Home Appliances,51447.27,11900.64,Profitable
+ORD01405,2025-11-26,2025,November,11,Odisha,India,East,Female,47,Furniture,54679.78,5271.0,Profitable
+ORD01388,2025-11-26,2025,November,11,Uttar Pradesh,India,North,Female,34,Electronics,54376.31,8680.99,Profitable
+ORD01407,2025-11-27,2025,November,11,Bihar,India,East,Male,62,Furniture,34894.29,3003.04,Profitable
+ORD01450,2025-12-01,2025,December,12,Maharashtra,India,West,Male,37,Electronics,41374.51,3346.4,Profitable
+ORD01423,2025-12-03,2025,December,12,Haryana,India,North,Male,45,Electronics,15085.45,3823.69,Profitable
+ORD01446,2025-12-04,2025,December,12,Bihar,India,East,Male,27,Groceries,28560.53,2721.15,Profitable
+ORD01431,2025-12-05,2025,December,12,Karnataka,India,South,Male,40,Electronics,62841.09,-751.01,Non-Profitable
+ORD01426,2025-12-05,2025,December,12,Uttar Pradesh,India,North,Male,50,Furniture,23387.48,3985.09,Profitable
+ORD01420,2025-12-06,2025,December,12,Delhi,India,North,Female,38,Electronics,74810.85,5712.87,Profitable
+ORD01451,2025-12-06,2025,December,12,Gujarat,India,West,Male,56,Clothing,24763.01,2807.98,Profitable
+ORD01442,2025-12-07,2025,December,12,West Bengal,India,East,Male,23,Home Appliances,42143.55,13250.67,Profitable
+ORD01454,2025-12-08,2025,December,12,Goa,India,West,Male,61,Sports,36213.96,5730.36,Profitable
+ORD01449,2025-12-09,2025,December,12,Maharashtra,India,West,Female,19,Clothing,44354.89,1970.95,Profitable
+ORD01443,2025-12-09,2025,December,12,Odisha,India,East,Female,22,Electronics,48513.21,1430.35,Profitable
+ORD01456,2025-12-10,2025,December,12,Madhya Pradesh,India,West,Male,56,Electronics,64572.15,-7287.52,Non-Profitable
+ORD01428,2025-12-10,2025,December,12,Rajasthan,India,North,Female,55,Furniture,22639.9,-2258.92,Non-Profitable
+ORD01439,2025-12-11,2025,December,12,Telangana,India,South,Female,53,Home Appliances,31366.81,-1351.43,Non-Profitable
+ORD01419,2025-12-12,2025,December,12,Delhi,India,North,Female,37,Groceries,32770.08,876.99,Profitable
+ORD01448,2025-12-12,2025,December,12,Jharkhand,India,East,Female,28,Electronics,35200.88,3858.92,Profitable
+ORD01438,2025-12-13,2025,December,12,Andhra Pradesh,India,South,Male,43,Sports,26728.26,464.38,Profitable
+ORD01424,2025-12-13,2025,December,12,Haryana,India,North,Female,28,Groceries,17651.54,-1560.56,Non-Profitable
+ORD01432,2025-12-13,2025,December,12,Karnataka,India,South,Female,45,Clothing,31009.8,-1310.68,Non-Profitable
+ORD01452,2025-12-14,2025,December,12,Gujarat,India,West,Male,48,Electronics,37334.1,2440.28,Profitable
+ORD01429,2025-12-15,2025,December,12,Himachal Pradesh,India,North,Female,52,Clothing,9392.26,687.88,Profitable
+ORD01447,2025-12-15,2025,December,12,Jharkhand,India,East,Female,25,Electronics,49196.58,-4878.14,Non-Profitable
+ORD01433,2025-12-15,2025,December,12,Tamil Nadu,India,South,Male,62,Sports,20240.06,5849.62,Profitable
+ORD01427,2025-12-16,2025,December,12,Rajasthan,India,North,Female,46,Groceries,30239.29,2944.94,Profitable
+ORD01441,2025-12-16,2025,December,12,West Bengal,India,East,Male,36,Sports,38405.57,-524.32,Non-Profitable
+ORD01436,2025-12-17,2025,December,12,Kerala,India,South,Female,20,Sports,30311.33,1927.55,Profitable
+ORD01425,2025-12-17,2025,December,12,Uttar Pradesh,India,North,Male,60,Sports,10466.58,-433.46,Non-Profitable
+ORD01422,2025-12-18,2025,December,12,Punjab,India,North,Female,30,Electronics,28063.03,-2565.62,Non-Profitable
+ORD01437,2025-12-19,2025,December,12,Andhra Pradesh,India,South,Male,25,Groceries,24975.78,-2172.7,Non-Profitable
+ORD01430,2025-12-21,2025,December,12,Himachal Pradesh,India,North,Male,48,Groceries,26721.0,5161.18,Profitable
+ORD01444,2025-12-21,2025,December,12,Odisha,India,East,Female,54,Furniture,25404.47,696.61,Profitable
+ORD01445,2025-12-22,2025,December,12,Bihar,India,East,Male,42,Sports,38098.51,2911.16,Profitable
+ORD01435,2025-12-22,2025,December,12,Kerala,India,South,Female,61,Home Appliances,54266.72,6628.26,Profitable
+ORD01455,2025-12-26,2025,December,12,Madhya Pradesh,India,West,Male,65,Home Appliances,13750.59,1041.92,Profitable
+ORD01434,2025-12-26,2025,December,12,Tamil Nadu,India,South,Female,42,Home Appliances,15535.59,3351.47,Profitable
+ORD01440,2025-12-26,2025,December,12,Telangana,India,South,Female,46,Furniture,51355.39,-1298.92,Non-Profitable
+ORD01453,2025-12-27,2025,December,12,Goa,India,West,Female,55,Electronics,62254.23,-6860.52,Non-Profitable
+ORD01421,2025-12-27,2025,December,12,Punjab,India,North,Female,54,Clothing,26667.55,-2951.87,Non-Profitable
+ORD01475,2026-01-01,2026,January,1,Andhra Pradesh,India,South,Female,42,Home Appliances,30532.72,562.29,Profitable
+ORD01459,2026-01-01,2026,January,1,Punjab,India,North,Male,42,Clothing,10194.18,676.98,Profitable
+ORD01472,2026-01-01,2026,January,1,Tamil Nadu,India,South,Female,57,Clothing,19357.38,-679.55,Non-Profitable
+ORD01483,2026-01-02,2026,January,1,Bihar,India,East,Female,38,Furniture,20991.94,2123.94,Profitable
+ORD01488,2026-01-02,2026,January,1,Maharashtra,India,West,Male,30,Groceries,28944.72,6917.69,Profitable
+ORD01481,2026-01-02,2026,January,1,Odisha,India,East,Female,30,Furniture,26352.31,1766.79,Profitable
+ORD01465,2026-01-02,2026,January,1,Rajasthan,India,North,Female,40,Groceries,13599.86,3470.06,Profitable
+ORD01458,2026-01-04,2026,January,1,Delhi,India,North,Male,18,Furniture,16702.62,4943.7,Profitable
+ORD01469,2026-01-04,2026,January,1,Karnataka,India,South,Male,65,Groceries,18446.39,-891.76,Non-Profitable
+ORD01457,2026-01-05,2026,January,1,Delhi,India,North,Female,58,Furniture,30714.44,2798.43,Profitable
+ORD01470,2026-01-05,2026,January,1,Karnataka,India,South,Male,55,Furniture,49110.79,-5588.08,Non-Profitable
+ORD01474,2026-01-06,2026,January,1,Kerala,India,South,Female,28,Electronics,45858.73,14489.35,Profitable
+ORD01464,2026-01-08,2026,January,1,Uttar Pradesh,India,North,Female,35,Groceries,14546.98,487.3,Profitable
+ORD01480,2026-01-08,2026,January,1,West Bengal,India,East,Male,54,Electronics,30601.61,-3100.51,Non-Profitable
+ORD01473,2026-01-09,2026,January,1,Kerala,India,South,Female,36,Clothing,17159.17,416.74,Profitable
+ORD01467,2026-01-10,2026,January,1,Himachal Pradesh,India,North,Male,23,Furniture,20243.27,4225.35,Profitable
+ORD01494,2026-01-10,2026,January,1,Madhya Pradesh,India,West,Male,33,Clothing,20341.23,1283.76,Profitable
+ORD01487,2026-01-10,2026,January,1,Maharashtra,India,West,Female,30,Groceries,39974.34,-2770.95,Non-Profitable
+ORD01489,2026-01-11,2026,January,1,Gujarat,India,West,Male,42,Electronics,27929.09,4795.05,Profitable
+ORD01492,2026-01-13,2026,January,1,Goa,India,West,Female,54,Home Appliances,43462.58,4009.22,Profitable
+ORD01463,2026-01-13,2026,January,1,Uttar Pradesh,India,North,Female,36,Electronics,22753.63,4077.8,Profitable
+ORD01477,2026-01-14,2026,January,1,Telangana,India,South,Male,56,Sports,19332.6,5584.54,Profitable
+ORD01486,2026-01-15,2026,January,1,Jharkhand,India,East,Male,62,Electronics,19722.54,4733.8,Profitable
+ORD01479,2026-01-15,2026,January,1,West Bengal,India,East,Male,54,Electronics,47755.38,6927.42,Profitable
+ORD01484,2026-01-16,2026,January,1,Bihar,India,East,Female,47,Clothing,19246.1,4667.59,Profitable
+ORD01485,2026-01-16,2026,January,1,Jharkhand,India,East,Male,64,Clothing,29661.45,9068.72,Profitable
+ORD01493,2026-01-18,2026,January,1,Madhya Pradesh,India,West,Male,22,Home Appliances,14677.03,4242.22,Profitable
+ORD01491,2026-01-20,2026,January,1,Goa,India,West,Female,52,Groceries,15344.97,-786.15,Non-Profitable
+ORD01471,2026-01-21,2026,January,1,Tamil Nadu,India,South,Male,30,Home Appliances,14814.14,-1072.1,Non-Profitable
+ORD01478,2026-01-21,2026,January,1,Telangana,India,South,Female,39,Home Appliances,15556.39,2625.0,Profitable
+ORD01476,2026-01-23,2026,January,1,Andhra Pradesh,India,South,Male,53,Sports,34696.49,2467.39,Profitable
+ORD01461,2026-01-24,2026,January,1,Haryana,India,North,Female,39,Sports,16400.77,4205.31,Profitable
+ORD01490,2026-01-25,2026,January,1,Gujarat,India,West,Female,30,Home Appliances,20541.12,456.77,Profitable
+ORD01482,2026-01-25,2026,January,1,Odisha,India,East,Male,59,Clothing,19598.49,474.98,Profitable
+ORD01466,2026-01-25,2026,January,1,Rajasthan,India,North,Male,20,Electronics,27415.07,-2819.61,Non-Profitable
+ORD01468,2026-01-26,2026,January,1,Himachal Pradesh,India,North,Female,61,Sports,26114.0,5028.46,Profitable
+ORD01462,2026-01-27,2026,January,1,Haryana,India,North,Female,61,Furniture,18184.74,229.42,Profitable
+ORD01460,2026-01-27,2026,January,1,Punjab,India,North,Male,65,Furniture,21049.89,2147.09,Profitable
+ORD01521,2026-02-01,2026,February,2,Bihar,India,East,Male,21,Electronics,44577.09,300.73,Profitable
+ORD01507,2026-02-01,2026,February,2,Karnataka,India,South,Female,59,Electronics,57450.56,3728.42,Profitable
+ORD01503,2026-02-01,2026,February,2,Rajasthan,India,North,Male,51,Furniture,49873.79,4073.97,Profitable
+ORD01531,2026-02-03,2026,February,2,Madhya Pradesh,India,West,Female,65,Sports,9432.95,1972.91,Profitable
+ORD01519,2026-02-03,2026,February,2,Odisha,India,East,Female,57,Clothing,11537.18,790.21,Profitable
+ORD01515,2026-02-03,2026,February,2,Telangana,India,South,Male,34,Electronics,27951.75,-1207.62,Non-Profitable
+ORD01504,2026-02-04,2026,February,2,Rajasthan,India,North,Female,19,Groceries,21970.09,2271.22,Profitable
+ORD01530,2026-02-05,2026,February,2,Goa,India,West,Male,38,Clothing,7891.71,-782.94,Non-Profitable
+ORD01499,2026-02-06,2026,February,2,Haryana,India,North,Female,35,Electronics,23490.17,1169.94,Profitable
+ORD01509,2026-02-06,2026,February,2,Tamil Nadu,India,South,Male,54,Home Appliances,22415.27,193.15,Profitable
+ORD01528,2026-02-07,2026,February,2,Gujarat,India,West,Female,54,Clothing,21109.7,-1140.47,Non-Profitable
+ORD01513,2026-02-08,2026,February,2,Andhra Pradesh,India,South,Female,33,Furniture,31459.88,2192.96,Profitable
+ORD01525,2026-02-08,2026,February,2,Maharashtra,India,West,Female,25,Home Appliances,64906.58,-6310.87,Non-Profitable
+ORD01501,2026-02-08,2026,February,2,Uttar Pradesh,India,North,Male,55,Furniture,27867.42,3859.88,Profitable
+ORD01517,2026-02-09,2026,February,2,West Bengal,India,East,Male,21,Clothing,15019.57,4713.94,Profitable
+ORD01520,2026-02-10,2026,February,2,Odisha,India,East,Male,57,Home Appliances,31895.95,-2857.19,Non-Profitable
+ORD01498,2026-02-10,2026,February,2,Punjab,India,North,Female,63,Clothing,22717.69,241.31,Profitable
+ORD01527,2026-02-12,2026,February,2,Gujarat,India,West,Female,35,Clothing,26286.25,2191.76,Profitable
+ORD01505,2026-02-13,2026,February,2,Himachal Pradesh,India,North,Male,59,Groceries,19340.93,2890.95,Profitable
+ORD01523,2026-02-13,2026,February,2,Jharkhand,India,East,Male,20,Electronics,50179.22,-839.52,Non-Profitable
+ORD01497,2026-02-14,2026,February,2,Punjab,India,North,Male,63,Electronics,45496.32,12081.89,Profitable
+ORD01518,2026-02-16,2026,February,2,West Bengal,India,East,Female,24,Electronics,34335.82,4648.82,Profitable
+ORD01495,2026-02-17,2026,February,2,Delhi,India,North,Male,61,Electronics,30465.31,5798.15,Profitable
+ORD01500,2026-02-17,2026,February,2,Haryana,India,North,Female,32,Clothing,18537.72,592.63,Profitable
+ORD01510,2026-02-17,2026,February,2,Tamil Nadu,India,South,Male,46,Groceries,15560.79,180.74,Profitable
+ORD01496,2026-02-18,2026,February,2,Delhi,India,North,Female,23,Electronics,35429.1,5966.34,Profitable
+ORD01526,2026-02-18,2026,February,2,Maharashtra,India,West,Female,23,Home Appliances,56348.54,-233.31,Non-Profitable
+ORD01508,2026-02-20,2026,February,2,Karnataka,India,South,Female,51,Clothing,18735.2,-1476.77,Non-Profitable
+ORD01512,2026-02-21,2026,February,2,Kerala,India,South,Male,33,Home Appliances,28248.75,2651.43,Profitable
+ORD01532,2026-02-21,2026,February,2,Madhya Pradesh,India,West,Female,34,Groceries,13554.93,-1561.38,Non-Profitable
+ORD01524,2026-02-22,2026,February,2,Jharkhand,India,East,Male,31,Furniture,30160.37,3024.81,Profitable
+ORD01522,2026-02-24,2026,February,2,Bihar,India,East,Male,65,Electronics,49372.87,-3992.85,Non-Profitable
+ORD01506,2026-02-24,2026,February,2,Himachal Pradesh,India,North,Male,43,Sports,9181.98,1145.21,Profitable
+ORD01516,2026-02-25,2026,February,2,Telangana,India,South,Male,47,Furniture,13541.54,-1225.91,Non-Profitable
+ORD01502,2026-02-25,2026,February,2,Uttar Pradesh,India,North,Male,23,Furniture,45607.79,-4294.6,Non-Profitable
+ORD01511,2026-02-26,2026,February,2,Kerala,India,South,Female,52,Electronics,14073.46,-1658.74,Non-Profitable
+ORD01514,2026-02-27,2026,February,2,Andhra Pradesh,India,South,Male,47,Home Appliances,13338.31,657.05,Profitable
+ORD01529,2026-02-27,2026,February,2,Goa,India,West,Female,46,Home Appliances,15427.19,2858.63,Profitable
+ORD01538,2026-03-02,2026,March,3,Haryana,India,North,Female,24,Furniture,51500.76,-3373.75,Non-Profitable
+ORD01545,2026-03-06,2026,March,3,Karnataka,India,South,Male,46,Groceries,30164.12,5939.17,Profitable
+ORD01552,2026-03-07,2026,March,3,Andhra Pradesh,India,South,Male,65,Furniture,16186.72,467.06,Profitable
+ORD01560,2026-03-07,2026,March,3,Bihar,India,East,Male,19,Electronics,39518.02,-1001.48,Non-Profitable
+ORD01567,2026-03-07,2026,March,3,Goa,India,West,Male,33,Electronics,27265.61,3246.14,Profitable
+ORD01561,2026-03-08,2026,March,3,Jharkhand,India,East,Female,45,Electronics,30832.44,4794.76,Profitable
+ORD01559,2026-03-09,2026,March,3,Bihar,India,East,Male,23,Clothing,11193.03,-196.97,Non-Profitable
+ORD01537,2026-03-11,2026,March,3,Haryana,India,North,Female,43,Clothing,23018.67,-1675.61,Non-Profitable
+ORD01533,2026-03-14,2026,March,3,Delhi,India,North,Female,65,Groceries,15971.75,-584.95,Non-Profitable
+ORD01556,2026-03-14,2026,March,3,West Bengal,India,East,Female,50,Sports,9834.66,1775.42,Profitable
+ORD01565,2026-03-15,2026,March,3,Gujarat,India,West,Male,42,Electronics,44279.44,3200.31,Profitable
+ORD01566,2026-03-15,2026,March,3,Gujarat,India,West,Female,24,Clothing,23164.2,7106.08,Profitable
+ORD01563,2026-03-15,2026,March,3,Maharashtra,India,West,Male,47,Groceries,32745.3,6019.18,Profitable
+ORD01558,2026-03-15,2026,March,3,Odisha,India,East,Male,20,Home Appliances,37504.02,3133.24,Profitable
+ORD01547,2026-03-15,2026,March,3,Tamil Nadu,India,South,Female,31,Electronics,48121.64,12709.62,Profitable
+ORD01544,2026-03-16,2026,March,3,Himachal Pradesh,India,North,Male,58,Furniture,13762.8,796.61,Profitable
+ORD01564,2026-03-16,2026,March,3,Maharashtra,India,West,Female,61,Home Appliances,66971.1,3080.94,Profitable
+ORD01542,2026-03-16,2026,March,3,Rajasthan,India,North,Male,20,Home Appliances,38406.84,2778.21,Profitable
+ORD01548,2026-03-16,2026,March,3,Tamil Nadu,India,South,Male,37,Electronics,29738.38,6035.92,Profitable
+ORD01553,2026-03-16,2026,March,3,Telangana,India,South,Male,36,Sports,37550.12,8756.32,Profitable
+ORD01534,2026-03-17,2026,March,3,Delhi,India,North,Female,47,Furniture,59212.19,12514.63,Profitable
+ORD01546,2026-03-17,2026,March,3,Karnataka,India,South,Male,56,Sports,36384.73,5338.6,Profitable
+ORD01557,2026-03-17,2026,March,3,Odisha,India,East,Female,57,Home Appliances,22539.24,-2175.87,Non-Profitable
+ORD01555,2026-03-18,2026,March,3,West Bengal,India,East,Male,60,Home Appliances,32578.49,4006.87,Profitable
+ORD01543,2026-03-19,2026,March,3,Himachal Pradesh,India,North,Female,65,Sports,13892.65,-429.86,Non-Profitable
+ORD01540,2026-03-19,2026,March,3,Uttar Pradesh,India,North,Male,20,Electronics,46993.15,10020.53,Profitable
+ORD01549,2026-03-20,2026,March,3,Kerala,India,South,Female,46,Sports,27716.55,803.23,Profitable
+ORD01550,2026-03-20,2026,March,3,Kerala,India,South,Female,19,Home Appliances,32480.62,1364.91,Profitable
+ORD01570,2026-03-21,2026,March,3,Madhya Pradesh,India,West,Male,23,Groceries,18284.96,2664.77,Profitable
+ORD01535,2026-03-21,2026,March,3,Punjab,India,North,Female,56,Home Appliances,21312.49,2655.24,Profitable
+ORD01569,2026-03-23,2026,March,3,Madhya Pradesh,India,West,Female,30,Electronics,35433.41,-3768.78,Non-Profitable
+ORD01551,2026-03-25,2026,March,3,Andhra Pradesh,India,South,Male,24,Electronics,22409.21,992.48,Profitable
+ORD01562,2026-03-25,2026,March,3,Jharkhand,India,East,Male,64,Electronics,56544.4,13841.99,Profitable
+ORD01541,2026-03-25,2026,March,3,Rajasthan,India,North,Male,52,Sports,27550.19,602.9,Profitable
+ORD01568,2026-03-26,2026,March,3,Goa,India,West,Female,54,Groceries,12925.43,2388.87,Profitable
+ORD01536,2026-03-26,2026,March,3,Punjab,India,North,Female,43,Clothing,28919.35,8930.87,Profitable
+ORD01554,2026-03-26,2026,March,3,Telangana,India,South,Female,61,Groceries,17510.0,-1708.71,Non-Profitable
+ORD01539,2026-03-26,2026,March,3,Uttar Pradesh,India,North,Male,54,Electronics,19208.78,5303.97,Profitable
+ORD01600,2026-04-01,2026,April,4,Jharkhand,India,East,Female,44,Sports,21363.55,5621.23,Profitable
+ORD01574,2026-04-01,2026,April,4,Punjab,India,North,Female,36,Home Appliances,45450.48,-3919.39,Non-Profitable
+ORD01589,2026-04-02,2026,April,4,Andhra Pradesh,India,South,Male,56,Groceries,21713.65,5480.33,Profitable
+ORD01571,2026-04-03,2026,April,4,Delhi,India,North,Female,19,Clothing,14676.92,2468.63,Profitable
+ORD01581,2026-04-03,2026,April,4,Himachal Pradesh,India,North,Male,57,Home Appliances,31377.45,6905.36,Profitable
+ORD01579,2026-04-03,2026,April,4,Rajasthan,India,North,Male,39,Groceries,23772.67,-2522.38,Non-Profitable
+ORD01606,2026-04-05,2026,April,4,Goa,India,West,Female,38,Clothing,30704.26,6916.81,Profitable
+ORD01599,2026-04-05,2026,April,4,Jharkhand,India,East,Female,60,Clothing,38160.5,10110.03,Profitable
+ORD01575,2026-04-06,2026,April,4,Haryana,India,North,Female,18,Electronics,34545.08,936.8,Profitable
+ORD01582,2026-04-06,2026,April,4,Himachal Pradesh,India,North,Female,32,Furniture,48482.38,11740.0,Profitable
+ORD01598,2026-04-07,2026,April,4,Bihar,India,East,Female,26,Groceries,18159.16,5400.61,Profitable
+ORD01605,2026-04-07,2026,April,4,Goa,India,West,Female,44,Electronics,37770.28,8886.47,Profitable
+ORD01604,2026-04-07,2026,April,4,Gujarat,India,West,Female,64,Home Appliances,37525.5,11857.45,Profitable
+ORD01580,2026-04-07,2026,April,4,Rajasthan,India,North,Female,56,Groceries,21747.77,751.13,Profitable
+ORD01597,2026-04-10,2026,April,4,Bihar,India,East,Female,45,Electronics,26849.5,5510.48,Profitable
+ORD01608,2026-04-10,2026,April,4,Madhya Pradesh,India,West,Female,19,Furniture,23298.83,1920.21,Profitable
+ORD01596,2026-04-10,2026,April,4,Odisha,India,East,Male,21,Sports,34427.31,8799.84,Profitable
+ORD01576,2026-04-11,2026,April,4,Haryana,India,North,Female,22,Furniture,44495.33,12146.22,Profitable
+ORD01592,2026-04-11,2026,April,4,Telangana,India,South,Female,51,Sports,23955.28,-281.91,Non-Profitable
+ORD01584,2026-04-12,2026,April,4,Karnataka,India,South,Male,25,Groceries,27019.47,830.71,Profitable
+ORD01577,2026-04-14,2026,April,4,Uttar Pradesh,India,North,Male,23,Groceries,14213.91,4006.33,Profitable
+ORD01586,2026-04-15,2026,April,4,Tamil Nadu,India,South,Male,51,Groceries,20308.48,1712.75,Profitable
+ORD01572,2026-04-16,2026,April,4,Delhi,India,North,Male,49,Electronics,64032.85,15609.99,Profitable
+ORD01583,2026-04-16,2026,April,4,Karnataka,India,South,Female,60,Home Appliances,70711.22,-1381.14,Non-Profitable
+ORD01601,2026-04-16,2026,April,4,Maharashtra,India,West,Male,43,Groceries,23720.05,5631.39,Profitable
+ORD01594,2026-04-17,2026,April,4,West Bengal,India,East,Male,32,Furniture,30793.09,1706.05,Profitable
+ORD01607,2026-04-20,2026,April,4,Madhya Pradesh,India,West,Female,36,Electronics,56083.23,-6663.18,Non-Profitable
+ORD01593,2026-04-20,2026,April,4,West Bengal,India,East,Male,56,Furniture,49948.38,-4452.88,Non-Profitable
+ORD01591,2026-04-21,2026,April,4,Telangana,India,South,Female,36,Home Appliances,38476.69,-2823.63,Non-Profitable
+ORD01590,2026-04-22,2026,April,4,Andhra Pradesh,India,South,Male,29,Furniture,43508.19,3448.58,Profitable
+ORD01595,2026-04-22,2026,April,4,Odisha,India,East,Female,45,Furniture,33090.05,2903.44,Profitable
+ORD01603,2026-04-23,2026,April,4,Gujarat,India,West,Male,64,Groceries,14214.22,-144.2,Non-Profitable
+ORD01587,2026-04-23,2026,April,4,Kerala,India,South,Female,57,Electronics,22667.0,4427.18,Profitable
+ORD01585,2026-04-23,2026,April,4,Tamil Nadu,India,South,Male,29,Clothing,13448.84,1324.56,Profitable
+ORD01588,2026-04-24,2026,April,4,Kerala,India,South,Male,31,Groceries,13060.47,3499.05,Profitable
+ORD01602,2026-04-25,2026,April,4,Maharashtra,India,West,Male,42,Furniture,33322.55,-1500.44,Non-Profitable
+ORD01573,2026-04-26,2026,April,4,Punjab,India,North,Female,47,Furniture,41461.53,10694.8,Profitable
+ORD01578,2026-04-26,2026,April,4,Uttar Pradesh,India,North,Female,62,Clothing,40026.36,2438.78,Profitable
+ORD01642,2026-05-01,2026,May,5,Gujarat,India,West,Male,37,Clothing,40185.3,-2907.18,Non-Profitable
+ORD01626,2026-05-01,2026,May,5,Kerala,India,South,Male,39,Electronics,37038.94,159.83,Profitable
+ORD01644,2026-05-03,2026,May,5,Goa,India,West,Male,53,Home Appliances,47332.31,-1431.06,Non-Profitable
+ORD01633,2026-05-03,2026,May,5,Odisha,India,East,Female,46,Electronics,22510.24,-2065.27,Non-Profitable
+ORD01615,2026-05-03,2026,May,5,Uttar Pradesh,India,North,Female,21,Clothing,36883.93,2800.11,Profitable
+ORD01629,2026-05-04,2026,May,5,Telangana,India,South,Female,28,Furniture,48132.72,9818.87,Profitable
+ORD01610,2026-05-05,2026,May,5,Delhi,India,North,Female,43,Sports,40059.39,1548.24,Profitable
+ORD01625,2026-05-06,2026,May,5,Kerala,India,South,Male,25,Electronics,14153.16,3739.63,Profitable
+ORD01624,2026-05-07,2026,May,5,Tamil Nadu,India,South,Male,31,Electronics,33496.43,6754.66,Profitable
+ORD01618,2026-05-08,2026,May,5,Rajasthan,India,North,Male,22,Furniture,16154.77,-1107.3,Non-Profitable
+ORD01645,2026-05-09,2026,May,5,Madhya Pradesh,India,West,Male,38,Groceries,14085.77,4081.31,Profitable
+ORD01646,2026-05-11,2026,May,5,Madhya Pradesh,India,West,Female,41,Home Appliances,34971.01,10696.9,Profitable
+ORD01640,2026-05-11,2026,May,5,Maharashtra,India,West,Female,24,Clothing,34858.81,-4167.87,Non-Profitable
+ORD01634,2026-05-11,2026,May,5,Odisha,India,East,Male,47,Clothing,19748.48,4712.38,Profitable
+ORD01632,2026-05-12,2026,May,5,West Bengal,India,East,Female,36,Sports,21115.68,-254.3,Non-Profitable
+ORD01636,2026-05-13,2026,May,5,Bihar,India,East,Female,18,Sports,20408.49,2267.89,Profitable
+ORD01641,2026-05-13,2026,May,5,Gujarat,India,West,Female,22,Electronics,43232.78,1071.87,Profitable
+ORD01623,2026-05-13,2026,May,5,Tamil Nadu,India,South,Female,65,Sports,28407.69,-2642.66,Non-Profitable
+ORD01630,2026-05-13,2026,May,5,Telangana,India,South,Female,44,Furniture,48748.96,8818.28,Profitable
+ORD01613,2026-05-15,2026,May,5,Haryana,India,North,Female,56,Home Appliances,43354.52,8120.67,Profitable
+ORD01620,2026-05-15,2026,May,5,Himachal Pradesh,India,North,Male,52,Groceries,25904.85,1284.42,Profitable
+ORD01622,2026-05-17,2026,May,5,Karnataka,India,South,Male,43,Groceries,18799.29,3364.57,Profitable
+ORD01631,2026-05-17,2026,May,5,West Bengal,India,East,Male,49,Groceries,11651.58,507.46,Profitable
+ORD01643,2026-05-18,2026,May,5,Goa,India,West,Female,25,Electronics,55865.87,8478.79,Profitable
+ORD01614,2026-05-18,2026,May,5,Haryana,India,North,Male,38,Furniture,47196.74,-3576.11,Non-Profitable
+ORD01617,2026-05-18,2026,May,5,Rajasthan,India,North,Female,20,Home Appliances,38967.74,1405.92,Profitable
+ORD01627,2026-05-19,2026,May,5,Andhra Pradesh,India,South,Female,38,Groceries,25655.05,170.25,Profitable
+ORD01612,2026-05-20,2026,May,5,Punjab,India,North,Female,19,Clothing,31138.61,-2629.79,Non-Profitable
+ORD01619,2026-05-21,2026,May,5,Himachal Pradesh,India,North,Female,48,Electronics,27805.35,-686.27,Non-Profitable
+ORD01621,2026-05-22,2026,May,5,Karnataka,India,South,Male,21,Sports,42102.18,13258.69,Profitable
+ORD01637,2026-05-23,2026,May,5,Jharkhand,India,East,Male,23,Clothing,19286.6,-1263.33,Non-Profitable
+ORD01639,2026-05-24,2026,May,5,Maharashtra,India,West,Female,18,Furniture,32057.27,-2175.61,Non-Profitable
+ORD01628,2026-05-26,2026,May,5,Andhra Pradesh,India,South,Male,60,Electronics,55842.75,11458.53,Profitable
+ORD01635,2026-05-26,2026,May,5,Bihar,India,East,Male,54,Clothing,34004.23,5807.31,Profitable
+ORD01638,2026-05-26,2026,May,5,Jharkhand,India,East,Female,32,Furniture,12234.4,1877.27,Profitable
+ORD01609,2026-05-27,2026,May,5,Delhi,India,North,Female,43,Electronics,56723.29,7551.56,Profitable
+ORD01611,2026-05-27,2026,May,5,Punjab,India,North,Female,27,Sports,13643.86,1346.53,Profitable
+ORD01616,2026-05-27,2026,May,5,Uttar Pradesh,India,North,Male,57,Sports,13937.33,3230.47,Profitable
+ORD01673,2026-06-01,2026,June,6,Bihar,India,East,Female,24,Clothing,15137.49,3909.4,Profitable
+ORD01665,2026-06-04,2026,June,6,Andhra Pradesh,India,South,Female,47,Electronics,47383.04,11449.05,Profitable
+ORD01680,2026-06-05,2026,June,6,Gujarat,India,West,Female,27,Groceries,12359.31,-15.38,Non-Profitable
+ORD01677,2026-06-05,2026,June,6,Maharashtra,India,West,Female,39,Sports,47058.92,14549.58,Profitable
+ORD01650,2026-06-05,2026,June,6,Punjab,India,North,Male,59,Electronics,42183.13,-3948.51,Non-Profitable
+ORD01652,2026-06-06,2026,June,6,Haryana,India,North,Male,45,Groceries,17929.26,4805.74,Profitable
+ORD01658,2026-06-07,2026,June,6,Himachal Pradesh,India,North,Female,33,Electronics,52869.59,12202.06,Profitable
+ORD01664,2026-06-07,2026,June,6,Kerala,India,South,Male,53,Electronics,14854.51,1804.98,Profitable
+ORD01669,2026-06-07,2026,June,6,West Bengal,India,East,Male,23,Groceries,7555.39,1589.41,Profitable
+ORD01660,2026-06-08,2026,June,6,Karnataka,India,South,Male,58,Clothing,33244.91,-1307.86,Non-Profitable
+ORD01681,2026-06-09,2026,June,6,Goa,India,West,Male,39,Groceries,11094.01,2978.03,Profitable
+ORD01651,2026-06-10,2026,June,6,Haryana,India,North,Female,50,Groceries,18465.74,751.21,Profitable
+ORD01682,2026-06-12,2026,June,6,Goa,India,West,Female,61,Furniture,18004.94,3635.48,Profitable
+ORD01671,2026-06-12,2026,June,6,Odisha,India,East,Male,63,Groceries,7813.96,183.72,Profitable
+ORD01683,2026-06-15,2026,June,6,Madhya Pradesh,India,West,Female,18,Furniture,48974.94,11701.88,Profitable
+ORD01655,2026-06-15,2026,June,6,Rajasthan,India,North,Male,31,Electronics,30784.25,699.99,Profitable
+ORD01666,2026-06-16,2026,June,6,Andhra Pradesh,India,South,Female,59,Furniture,29526.33,4967.81,Profitable
+ORD01676,2026-06-18,2026,June,6,Jharkhand,India,East,Female,45,Electronics,29066.5,8332.88,Profitable
+ORD01662,2026-06-18,2026,June,6,Tamil Nadu,India,South,Male,27,Sports,36483.78,7117.9,Profitable
+ORD01667,2026-06-18,2026,June,6,Telangana,India,South,Male,65,Electronics,18501.79,4530.3,Profitable
+ORD01648,2026-06-19,2026,June,6,Delhi,India,North,Female,25,Furniture,37527.61,-1944.17,Non-Profitable
+ORD01657,2026-06-19,2026,June,6,Himachal Pradesh,India,North,Female,61,Electronics,35221.49,986.47,Profitable
+ORD01663,2026-06-20,2026,June,6,Kerala,India,South,Female,47,Home Appliances,20908.34,-1593.54,Non-Profitable
+ORD01672,2026-06-21,2026,June,6,Odisha,India,East,Female,34,Clothing,20952.5,2747.32,Profitable
+ORD01668,2026-06-21,2026,June,6,Telangana,India,South,Male,31,Clothing,11222.05,2477.2,Profitable
+ORD01670,2026-06-21,2026,June,6,West Bengal,India,East,Female,41,Home Appliances,36846.32,95.31,Profitable
+ORD01674,2026-06-22,2026,June,6,Bihar,India,East,Male,40,Clothing,9458.03,-78.39,Non-Profitable
+ORD01649,2026-06-22,2026,June,6,Punjab,India,North,Female,59,Clothing,8616.91,1653.58,Profitable
+ORD01647,2026-06-24,2026,June,6,Delhi,India,North,Female,62,Electronics,48679.8,9245.98,Profitable
+ORD01679,2026-06-24,2026,June,6,Gujarat,India,West,Male,49,Electronics,55490.02,8347.18,Profitable
+ORD01656,2026-06-24,2026,June,6,Rajasthan,India,North,Male,49,Home Appliances,16178.28,3587.42,Profitable
+ORD01675,2026-06-25,2026,June,6,Jharkhand,India,East,Female,65,Clothing,27456.07,4168.54,Profitable
+ORD01684,2026-06-25,2026,June,6,Madhya Pradesh,India,West,Male,18,Home Appliances,23157.73,3446.38,Profitable
+ORD01678,2026-06-25,2026,June,6,Maharashtra,India,West,Female,50,Groceries,17335.31,4682.02,Profitable
+ORD01653,2026-06-25,2026,June,6,Uttar Pradesh,India,North,Male,40,Groceries,13767.82,-1131.85,Non-Profitable
+ORD01659,2026-06-26,2026,June,6,Karnataka,India,South,Male,22,Home Appliances,45952.46,-314.95,Non-Profitable
+ORD01661,2026-06-26,2026,June,6,Tamil Nadu,India,South,Female,49,Furniture,19845.01,5744.37,Profitable
+ORD01654,2026-06-27,2026,June,6,Uttar Pradesh,India,North,Female,25,Electronics,23826.51,5683.7,Profitable
+ORD01719,2026-07-01,2026,July,7,Goa,India,West,Female,42,Electronics,16601.96,-792.39,Non-Profitable
+ORD01691,2026-07-01,2026,July,7,Uttar Pradesh,India,North,Male,33,Groceries,21293.13,-806.06,Non-Profitable
+ORD01703,2026-07-02,2026,July,7,Andhra Pradesh,India,South,Male,65,Clothing,34700.49,-1987.25,Non-Profitable
+ORD01702,2026-07-02,2026,July,7,Kerala,India,South,Female,20,Clothing,9246.42,2617.21,Profitable
+ORD01721,2026-07-04,2026,July,7,Madhya Pradesh,India,West,Male,45,Home Appliances,45232.12,541.29,Profitable
+ORD01687,2026-07-05,2026,July,7,Punjab,India,North,Male,44,Furniture,47195.85,12503.23,Profitable
+ORD01694,2026-07-05,2026,July,7,Rajasthan,India,North,Female,49,Clothing,16973.18,437.07,Profitable
+ORD01705,2026-07-05,2026,July,7,Telangana,India,South,Male,46,Electronics,62834.95,11038.42,Profitable
+ORD01708,2026-07-05,2026,July,7,West Bengal,India,East,Female,57,Furniture,13084.63,-1106.44,Non-Profitable
+ORD01713,2026-07-06,2026,July,7,Jharkhand,India,East,Male,38,Home Appliances,10487.24,-969.74,Non-Profitable
+ORD01685,2026-07-07,2026,July,7,Delhi,India,North,Male,30,Groceries,13794.14,-963.95,Non-Profitable
+ORD01695,2026-07-07,2026,July,7,Himachal Pradesh,India,North,Female,27,Furniture,18443.1,2183.02,Profitable
+ORD01692,2026-07-07,2026,July,7,Uttar Pradesh,India,North,Male,50,Clothing,29805.97,5032.36,Profitable
+ORD01720,2026-07-08,2026,July,7,Goa,India,West,Female,29,Home Appliances,23830.0,517.48,Profitable
+ORD01709,2026-07-08,2026,July,7,Odisha,India,East,Female,59,Groceries,8923.76,61.22,Profitable
+ORD01716,2026-07-09,2026,July,7,Maharashtra,India,West,Female,21,Clothing,23781.01,5641.4,Profitable
+ORD01714,2026-07-10,2026,July,7,Jharkhand,India,East,Female,48,Electronics,43391.61,9888.32,Profitable
+ORD01722,2026-07-10,2026,July,7,Madhya Pradesh,India,West,Female,32,Furniture,42555.51,11360.04,Profitable
+ORD01701,2026-07-11,2026,July,7,Kerala,India,South,Female,46,Electronics,27914.4,-1829.33,Non-Profitable
+ORD01699,2026-07-11,2026,July,7,Tamil Nadu,India,South,Female,65,Electronics,18732.77,4568.61,Profitable
+ORD01710,2026-07-15,2026,July,7,Odisha,India,East,Female,29,Electronics,43331.53,7152.57,Profitable
+ORD01711,2026-07-16,2026,July,7,Bihar,India,East,Female,44,Clothing,10289.49,-536.15,Non-Profitable
+ORD01697,2026-07-16,2026,July,7,Karnataka,India,South,Male,20,Electronics,62001.78,13321.05,Profitable
+ORD01715,2026-07-17,2026,July,7,Maharashtra,India,West,Male,25,Groceries,33933.36,1225.43,Profitable
+ORD01718,2026-07-18,2026,July,7,Gujarat,India,West,Male,32,Electronics,39754.72,2914.58,Profitable
+ORD01704,2026-07-19,2026,July,7,Andhra Pradesh,India,South,Male,21,Groceries,7913.3,-293.06,Non-Profitable
+ORD01706,2026-07-19,2026,July,7,Telangana,India,South,Male,40,Home Appliances,13299.88,3477.69,Profitable
+ORD01700,2026-07-20,2026,July,7,Tamil Nadu,India,South,Male,21,Groceries,30329.27,-1186.83,Non-Profitable
+ORD01686,2026-07-21,2026,July,7,Delhi,India,North,Male,57,Sports,22741.39,-675.09,Non-Profitable
+ORD01698,2026-07-21,2026,July,7,Karnataka,India,South,Male,21,Electronics,40494.72,545.41,Profitable
+ORD01707,2026-07-21,2026,July,7,West Bengal,India,East,Male,18,Clothing,21877.92,6394.62,Profitable
+ORD01693,2026-07-22,2026,July,7,Rajasthan,India,North,Female,48,Furniture,17115.93,3016.93,Profitable
+ORD01712,2026-07-25,2026,July,7,Bihar,India,East,Male,32,Sports,35325.4,5854.58,Profitable
+ORD01689,2026-07-26,2026,July,7,Haryana,India,North,Female,36,Electronics,23629.96,-1068.69,Non-Profitable
+ORD01690,2026-07-26,2026,July,7,Haryana,India,North,Male,20,Electronics,46045.37,7460.09,Profitable
+ORD01696,2026-07-26,2026,July,7,Himachal Pradesh,India,North,Female,53,Groceries,15004.77,4148.61,Profitable
+ORD01717,2026-07-27,2026,July,7,Gujarat,India,West,Female,51,Sports,14429.57,3397.4,Profitable
+ORD01688,2026-07-27,2026,July,7,Punjab,India,North,Male,36,Sports,21925.35,-2173.06,Non-Profitable
+ORD01749,2026-08-01,2026,August,8,Bihar,India,East,Female,49,Groceries,8746.84,647.78,Profitable
+ORD01736,2026-08-02,2026,August,8,Karnataka,India,South,Female,33,Groceries,36219.65,10584.79,Profitable
+ORD01738,2026-08-03,2026,August,8,Tamil Nadu,India,South,Male,22,Electronics,32518.74,-3723.89,Non-Profitable
+ORD01754,2026-08-04,2026,August,8,Maharashtra,India,West,Female,60,Clothing,42232.34,13033.25,Profitable
+ORD01731,2026-08-04,2026,August,8,Rajasthan,India,North,Female,48,Groceries,14881.63,-1195.36,Non-Profitable
+ORD01747,2026-08-05,2026,August,8,Odisha,India,East,Male,50,Furniture,37211.7,742.31,Profitable
+ORD01735,2026-08-06,2026,August,8,Karnataka,India,South,Female,52,Home Appliances,17006.44,-1577.69,Non-Profitable
+ORD01739,2026-08-06,2026,August,8,Kerala,India,South,Male,51,Furniture,42533.42,6205.42,Profitable
+ORD01737,2026-08-06,2026,August,8,Tamil Nadu,India,South,Male,47,Furniture,27948.77,-2567.15,Non-Profitable
+ORD01743,2026-08-06,2026,August,8,Telangana,India,South,Female,34,Furniture,48543.28,-2458.98,Non-Profitable
+ORD01730,2026-08-08,2026,August,8,Uttar Pradesh,India,North,Male,19,Electronics,17655.78,-637.02,Non-Profitable
+ORD01727,2026-08-09,2026,August,8,Haryana,India,North,Female,63,Sports,12263.34,3706.71,Profitable
+ORD01751,2026-08-09,2026,August,8,Jharkhand,India,East,Male,18,Furniture,47049.72,3771.84,Profitable
+ORD01725,2026-08-09,2026,August,8,Punjab,India,North,Female,20,Groceries,7551.35,1406.75,Profitable
+ORD01726,2026-08-10,2026,August,8,Punjab,India,North,Female,58,Furniture,19831.94,-732.54,Non-Profitable
+ORD01757,2026-08-12,2026,August,8,Goa,India,West,Female,61,Furniture,45568.44,10822.66,Profitable
+ORD01741,2026-08-13,2026,August,8,Andhra Pradesh,India,South,Female,31,Home Appliances,11344.35,-150.01,Non-Profitable
+ORD01758,2026-08-14,2026,August,8,Goa,India,West,Male,60,Clothing,10477.76,1780.09,Profitable
+ORD01746,2026-08-14,2026,August,8,West Bengal,India,East,Female,27,Clothing,17644.71,2234.95,Profitable
+ORD01742,2026-08-15,2026,August,8,Andhra Pradesh,India,South,Female,34,Clothing,32421.71,279.76,Profitable
+ORD01753,2026-08-15,2026,August,8,Maharashtra,India,West,Male,50,Electronics,56740.81,16772.19,Profitable
+ORD01759,2026-08-17,2026,August,8,Madhya Pradesh,India,West,Male,42,Electronics,14572.72,171.75,Profitable
+ORD01748,2026-08-17,2026,August,8,Odisha,India,East,Female,59,Groceries,12600.31,319.29,Profitable
+ORD01756,2026-08-18,2026,August,8,Gujarat,India,West,Female,40,Groceries,8645.09,2136.6,Profitable
+ORD01729,2026-08-18,2026,August,8,Uttar Pradesh,India,North,Female,43,Furniture,25513.43,-1880.0,Non-Profitable
+ORD01744,2026-08-19,2026,August,8,Telangana,India,South,Female,39,Furniture,47379.13,6606.31,Profitable
+ORD01755,2026-08-20,2026,August,8,Gujarat,India,West,Female,53,Electronics,63064.8,-5492.7,Non-Profitable
+ORD01728,2026-08-20,2026,August,8,Haryana,India,North,Male,51,Groceries,20953.35,5043.83,Profitable
+ORD01732,2026-08-20,2026,August,8,Rajasthan,India,North,Female,47,Clothing,23891.7,2300.51,Profitable
+ORD01724,2026-08-22,2026,August,8,Delhi,India,North,Female,31,Electronics,21669.61,343.45,Profitable
+ORD01760,2026-08-22,2026,August,8,Madhya Pradesh,India,West,Female,21,Groceries,7079.15,1798.99,Profitable
+ORD01740,2026-08-23,2026,August,8,Kerala,India,South,Male,22,Clothing,21856.58,-477.87,Non-Profitable
+ORD01750,2026-08-24,2026,August,8,Bihar,India,East,Male,59,Electronics,19419.59,2003.9,Profitable
+ORD01733,2026-08-24,2026,August,8,Himachal Pradesh,India,North,Female,64,Furniture,40749.25,4020.77,Profitable
+ORD01752,2026-08-24,2026,August,8,Jharkhand,India,East,Male,24,Clothing,33523.03,4190.59,Profitable
+ORD01745,2026-08-25,2026,August,8,West Bengal,India,East,Female,36,Sports,9076.17,-625.5,Non-Profitable
+ORD01723,2026-08-26,2026,August,8,Delhi,India,North,Female,64,Furniture,42509.11,-33.8,Non-Profitable
+ORD01734,2026-08-26,2026,August,8,Himachal Pradesh,India,North,Female,24,Electronics,26369.2,-194.78,Non-Profitable
+ORD01779,2026-09-01,2026,September,9,Andhra Pradesh,India,South,Female,18,Groceries,19682.53,3857.72,Profitable
+ORD01785,2026-09-01,2026,September,9,Odisha,India,East,Male,41,Sports,9547.06,-1076.37,Non-Profitable
+ORD01770,2026-09-01,2026,September,9,Rajasthan,India,North,Female,34,Sports,16659.52,3508.2,Profitable
+ORD01768,2026-09-01,2026,September,9,Uttar Pradesh,India,North,Male,19,Electronics,60796.52,13630.88,Profitable
+ORD01796,2026-09-02,2026,September,9,Goa,India,West,Female,25,Sports,30842.45,7047.2,Profitable
+ORD01765,2026-09-02,2026,September,9,Haryana,India,North,Male,46,Electronics,23912.7,-892.95,Non-Profitable
+ORD01762,2026-09-03,2026,September,9,Delhi,India,North,Female,50,Furniture,59263.75,16990.18,Profitable
+ORD01773,2026-09-05,2026,September,9,Karnataka,India,South,Male,38,Furniture,60953.08,17065.79,Profitable
+ORD01788,2026-09-07,2026,September,9,Bihar,India,East,Male,39,Home Appliances,22874.42,1995.08,Profitable
+ORD01777,2026-09-07,2026,September,9,Kerala,India,South,Male,47,Sports,11935.35,2854.9,Profitable
+ORD01769,2026-09-07,2026,September,9,Rajasthan,India,North,Female,61,Home Appliances,11125.81,2541.28,Profitable
+ORD01775,2026-09-09,2026,September,9,Tamil Nadu,India,South,Male,51,Groceries,27414.62,4869.2,Profitable
+ORD01761,2026-09-10,2026,September,9,Delhi,India,North,Female,34,Home Appliances,45966.97,2627.0,Profitable
+ORD01790,2026-09-10,2026,September,9,Jharkhand,India,East,Male,31,Furniture,31361.35,272.4,Profitable
+ORD01778,2026-09-11,2026,September,9,Kerala,India,South,Male,34,Sports,33469.81,2080.89,Profitable
+ORD01795,2026-09-12,2026,September,9,Goa,India,West,Female,33,Furniture,26125.88,6292.32,Profitable
+ORD01774,2026-09-12,2026,September,9,Karnataka,India,South,Male,31,Groceries,29368.36,7308.68,Profitable
+ORD01791,2026-09-12,2026,September,9,Maharashtra,India,West,Male,41,Sports,55176.14,8496.25,Profitable
+ORD01784,2026-09-12,2026,September,9,West Bengal,India,East,Female,65,Furniture,15100.03,-791.96,Non-Profitable
+ORD01772,2026-09-13,2026,September,9,Himachal Pradesh,India,North,Male,42,Furniture,32672.38,1966.26,Profitable
+ORD01789,2026-09-13,2026,September,9,Jharkhand,India,East,Male,65,Furniture,15332.03,3907.59,Profitable
+ORD01763,2026-09-13,2026,September,9,Punjab,India,North,Male,45,Sports,24660.68,7724.4,Profitable
+ORD01781,2026-09-13,2026,September,9,Telangana,India,South,Male,51,Home Appliances,53583.36,16469.11,Profitable
+ORD01792,2026-09-14,2026,September,9,Maharashtra,India,West,Male,47,Groceries,39140.07,-1520.35,Non-Profitable
+ORD01776,2026-09-14,2026,September,9,Tamil Nadu,India,South,Male,47,Electronics,47946.71,-5701.33,Non-Profitable
+ORD01793,2026-09-16,2026,September,9,Gujarat,India,West,Female,56,Home Appliances,50757.5,4694.03,Profitable
+ORD01764,2026-09-16,2026,September,9,Punjab,India,North,Female,25,Electronics,26797.4,584.96,Profitable
+ORD01782,2026-09-17,2026,September,9,Telangana,India,South,Male,61,Sports,14799.08,1762.19,Profitable
+ORD01783,2026-09-17,2026,September,9,West Bengal,India,East,Male,43,Sports,33886.7,-2431.42,Non-Profitable
+ORD01787,2026-09-20,2026,September,9,Bihar,India,East,Male,25,Groceries,12361.85,3350.93,Profitable
+ORD01786,2026-09-20,2026,September,9,Odisha,India,East,Female,48,Electronics,47581.66,-930.2,Non-Profitable
+ORD01794,2026-09-21,2026,September,9,Gujarat,India,West,Male,26,Clothing,13675.76,206.54,Profitable
+ORD01780,2026-09-22,2026,September,9,Andhra Pradesh,India,South,Male,38,Furniture,37782.36,88.89,Profitable
+ORD01771,2026-09-22,2026,September,9,Himachal Pradesh,India,North,Female,47,Sports,17047.31,282.3,Profitable
+ORD01798,2026-09-22,2026,September,9,Madhya Pradesh,India,West,Female,53,Furniture,22386.75,5231.97,Profitable
+ORD01767,2026-09-22,2026,September,9,Uttar Pradesh,India,North,Female,33,Sports,35102.95,6473.93,Profitable
+ORD01766,2026-09-24,2026,September,9,Haryana,India,North,Female,22,Clothing,17093.62,3056.21,Profitable
+ORD01797,2026-09-27,2026,September,9,Madhya Pradesh,India,West,Male,52,Clothing,33319.63,7740.61,Profitable
+ORD01803,2026-10-01,2026,October,10,Haryana,India,North,Female,49,Clothing,19362.22,2916.16,Profitable
+ORD01834,2026-10-03,2026,October,10,Goa,India,West,Female,59,Electronics,40179.52,3147.04,Profitable
+ORD01802,2026-10-04,2026,October,10,Punjab,India,North,Male,42,Electronics,26600.07,-863.41,Non-Profitable
+ORD01836,2026-10-05,2026,October,10,Madhya Pradesh,India,West,Female,29,Home Appliances,55028.99,1312.14,Profitable
+ORD01824,2026-10-05,2026,October,10,Odisha,India,East,Male,21,Electronics,30944.64,5410.39,Profitable
+ORD01832,2026-10-06,2026,October,10,Gujarat,India,West,Female,40,Electronics,68266.46,7149.74,Profitable
+ORD01812,2026-10-06,2026,October,10,Karnataka,India,South,Male,63,Clothing,26282.37,-804.61,Non-Profitable
+ORD01814,2026-10-06,2026,October,10,Tamil Nadu,India,South,Male,28,Electronics,75636.65,20543.4,Profitable
+ORD01821,2026-10-07,2026,October,10,West Bengal,India,East,Female,46,Electronics,18699.09,2219.94,Profitable
+ORD01818,2026-10-08,2026,October,10,Andhra Pradesh,India,South,Female,32,Groceries,8043.13,1646.08,Profitable
+ORD01835,2026-10-08,2026,October,10,Madhya Pradesh,India,West,Male,40,Sports,21058.03,-102.59,Non-Profitable
+ORD01822,2026-10-09,2026,October,10,West Bengal,India,East,Male,31,Furniture,14577.88,-1590.41,Non-Profitable
+ORD01815,2026-10-10,2026,October,10,Kerala,India,South,Female,29,Groceries,17083.18,-462.32,Non-Profitable
+ORD01817,2026-10-11,2026,October,10,Andhra Pradesh,India,South,Female,34,Clothing,34302.65,9140.23,Profitable
+ORD01828,2026-10-12,2026,October,10,Jharkhand,India,East,Male,25,Sports,37312.77,8645.97,Profitable
+ORD01811,2026-10-12,2026,October,10,Karnataka,India,South,Female,34,Sports,31657.78,-357.42,Non-Profitable
+ORD01801,2026-10-12,2026,October,10,Punjab,India,North,Female,24,Clothing,24965.25,-578.66,Non-Profitable
+ORD01808,2026-10-12,2026,October,10,Rajasthan,India,North,Male,55,Groceries,21257.17,-1972.72,Non-Profitable
+ORD01799,2026-10-13,2026,October,10,Delhi,India,North,Female,56,Clothing,15076.7,-1514.68,Non-Profitable
+ORD01829,2026-10-15,2026,October,10,Maharashtra,India,West,Male,29,Home Appliances,66451.71,14157.18,Profitable
+ORD01827,2026-10-16,2026,October,10,Jharkhand,India,East,Male,62,Sports,25545.71,4108.93,Profitable
+ORD01816,2026-10-16,2026,October,10,Kerala,India,South,Female,23,Clothing,20408.03,3035.96,Profitable
+ORD01830,2026-10-16,2026,October,10,Maharashtra,India,West,Male,39,Home Appliances,57626.2,-2673.39,Non-Profitable
+ORD01809,2026-10-18,2026,October,10,Himachal Pradesh,India,North,Female,28,Sports,36794.27,4236.0,Profitable
+ORD01804,2026-10-19,2026,October,10,Haryana,India,North,Male,45,Groceries,15743.55,-782.69,Non-Profitable
+ORD01813,2026-10-19,2026,October,10,Tamil Nadu,India,South,Male,21,Clothing,17389.1,1104.26,Profitable
+ORD01806,2026-10-19,2026,October,10,Uttar Pradesh,India,North,Female,37,Sports,30741.23,8283.89,Profitable
+ORD01805,2026-10-20,2026,October,10,Uttar Pradesh,India,North,Female,64,Clothing,31164.03,65.6,Profitable
+ORD01833,2026-10-21,2026,October,10,Goa,India,West,Female,52,Electronics,26789.39,7115.63,Profitable
+ORD01807,2026-10-21,2026,October,10,Rajasthan,India,North,Male,48,Groceries,11408.61,-834.98,Non-Profitable
+ORD01819,2026-10-21,2026,October,10,Telangana,India,South,Male,38,Electronics,43596.07,-1692.94,Non-Profitable
+ORD01831,2026-10-22,2026,October,10,Gujarat,India,West,Female,30,Home Appliances,51367.52,11822.22,Profitable
+ORD01810,2026-10-23,2026,October,10,Himachal Pradesh,India,North,Female,23,Electronics,23012.99,-2236.99,Non-Profitable
+ORD01826,2026-10-24,2026,October,10,Bihar,India,East,Male,60,Sports,37744.47,7598.6,Profitable
+ORD01800,2026-10-24,2026,October,10,Delhi,India,North,Male,53,Home Appliances,69444.36,5059.66,Profitable
+ORD01825,2026-10-26,2026,October,10,Bihar,India,East,Male,53,Furniture,51930.41,11096.69,Profitable
+ORD01820,2026-10-26,2026,October,10,Telangana,India,South,Female,35,Clothing,32077.06,1533.94,Profitable
+ORD01823,2026-10-27,2026,October,10,Odisha,India,East,Male,60,Furniture,23534.62,3120.32,Profitable
+ORD01862,2026-11-01,2026,November,11,Odisha,India,East,Male,27,Clothing,39536.6,-4396.82,Non-Profitable
+ORD01846,2026-11-01,2026,November,11,Rajasthan,India,North,Female,31,Electronics,22038.93,3814.58,Profitable
+ORD01864,2026-11-02,2026,November,11,Bihar,India,East,Female,28,Home Appliances,54972.94,13948.41,Profitable
+ORD01848,2026-11-02,2026,November,11,Himachal Pradesh,India,North,Female,28,Groceries,17356.35,897.56,Profitable
+ORD01873,2026-11-03,2026,November,11,Madhya Pradesh,India,West,Female,44,Electronics,41464.63,10142.46,Profitable
+ORD01840,2026-11-03,2026,November,11,Punjab,India,North,Female,47,Groceries,25425.99,7709.33,Profitable
+ORD01845,2026-11-03,2026,November,11,Rajasthan,India,North,Female,31,Clothing,9300.09,-270.47,Non-Profitable
+ORD01869,2026-11-05,2026,November,11,Gujarat,India,West,Female,60,Sports,33038.04,7953.89,Profitable
+ORD01860,2026-11-07,2026,November,11,West Bengal,India,East,Female,18,Groceries,22024.13,1883.03,Profitable
+ORD01856,2026-11-08,2026,November,11,Andhra Pradesh,India,South,Male,21,Clothing,22475.23,49.16,Profitable
+ORD01841,2026-11-10,2026,November,11,Haryana,India,North,Female,58,Electronics,61771.4,-1264.89,Non-Profitable
+ORD01839,2026-11-10,2026,November,11,Punjab,India,North,Female,50,Home Appliances,47594.03,10883.19,Profitable
+ORD01857,2026-11-11,2026,November,11,Telangana,India,South,Male,36,Clothing,31669.86,-736.27,Non-Profitable
+ORD01865,2026-11-14,2026,November,11,Jharkhand,India,East,Female,30,Home Appliances,18119.73,3114.03,Profitable
+ORD01850,2026-11-15,2026,November,11,Karnataka,India,South,Male,23,Groceries,10491.98,2078.37,Profitable
+ORD01874,2026-11-15,2026,November,11,Madhya Pradesh,India,West,Female,49,Home Appliances,37481.78,3915.84,Profitable
+ORD01868,2026-11-15,2026,November,11,Maharashtra,India,West,Male,29,Groceries,24741.44,4308.41,Profitable
+ORD01859,2026-11-15,2026,November,11,West Bengal,India,East,Male,50,Electronics,31581.63,9400.94,Profitable
+ORD01861,2026-11-16,2026,November,11,Odisha,India,East,Male,27,Clothing,12394.9,-833.6,Non-Profitable
+ORD01852,2026-11-17,2026,November,11,Tamil Nadu,India,South,Male,38,Furniture,39077.28,3395.04,Profitable
+ORD01855,2026-11-18,2026,November,11,Andhra Pradesh,India,South,Female,64,Groceries,19267.08,3896.2,Profitable
+ORD01838,2026-11-18,2026,November,11,Delhi,India,North,Male,28,Clothing,37882.75,11120.24,Profitable
+ORD01849,2026-11-18,2026,November,11,Karnataka,India,South,Female,31,Furniture,61113.81,15279.4,Profitable
+ORD01851,2026-11-18,2026,November,11,Tamil Nadu,India,South,Female,30,Furniture,34187.41,9971.34,Profitable
+ORD01844,2026-11-18,2026,November,11,Uttar Pradesh,India,North,Female,23,Groceries,24553.3,5462.58,Profitable
+ORD01854,2026-11-19,2026,November,11,Kerala,India,South,Male,35,Clothing,29530.21,4936.16,Profitable
+ORD01867,2026-11-20,2026,November,11,Maharashtra,India,West,Male,24,Clothing,23251.66,-1323.62,Non-Profitable
+ORD01858,2026-11-20,2026,November,11,Telangana,India,South,Male,50,Furniture,18064.36,1567.71,Profitable
+ORD01871,2026-11-21,2026,November,11,Goa,India,West,Female,42,Clothing,26373.0,4499.31,Profitable
+ORD01853,2026-11-21,2026,November,11,Kerala,India,South,Female,39,Clothing,30912.99,-3166.28,Non-Profitable
+ORD01837,2026-11-23,2026,November,11,Delhi,India,North,Female,29,Electronics,22054.78,5019.96,Profitable
+ORD01847,2026-11-23,2026,November,11,Himachal Pradesh,India,North,Male,62,Groceries,26416.32,3429.17,Profitable
+ORD01843,2026-11-23,2026,November,11,Uttar Pradesh,India,North,Female,28,Groceries,15917.88,-1747.02,Non-Profitable
+ORD01863,2026-11-24,2026,November,11,Bihar,India,East,Female,52,Clothing,38300.19,7417.6,Profitable
+ORD01872,2026-11-24,2026,November,11,Goa,India,West,Female,59,Electronics,31698.99,9068.93,Profitable
+ORD01870,2026-11-24,2026,November,11,Gujarat,India,West,Male,57,Furniture,35418.25,1919.73,Profitable
+ORD01866,2026-11-25,2026,November,11,Jharkhand,India,East,Male,58,Furniture,40658.48,685.83,Profitable
+ORD01842,2026-11-26,2026,November,11,Haryana,India,North,Male,27,Home Appliances,17483.61,586.78,Profitable
+ORD01906,2026-12-01,2026,December,12,Maharashtra,India,West,Female,22,Electronics,53945.49,8936.18,Profitable
+ORD01879,2026-12-02,2026,December,12,Haryana,India,North,Male,63,Home Appliances,43103.26,-3864.93,Non-Profitable
+ORD01885,2026-12-02,2026,December,12,Himachal Pradesh,India,North,Male,49,Furniture,16397.46,1214.2,Profitable
+ORD01876,2026-12-03,2026,December,12,Delhi,India,North,Male,56,Furniture,20470.19,-784.23,Non-Profitable
+ORD01892,2026-12-05,2026,December,12,Kerala,India,South,Male,65,Clothing,38789.5,-3920.79,Non-Profitable
+ORD01894,2026-12-06,2026,December,12,Andhra Pradesh,India,South,Female,60,Groceries,11497.83,213.24,Profitable
+ORD01884,2026-12-06,2026,December,12,Rajasthan,India,North,Female,48,Electronics,16778.71,-984.33,Non-Profitable
+ORD01891,2026-12-07,2026,December,12,Kerala,India,South,Female,41,Electronics,21783.74,-1065.34,Non-Profitable
+ORD01902,2026-12-08,2026,December,12,Bihar,India,East,Male,26,Sports,41879.07,2255.22,Profitable
+ORD01875,2026-12-08,2026,December,12,Delhi,India,North,Male,41,Electronics,35717.25,1099.48,Profitable
+ORD01900,2026-12-08,2026,December,12,Odisha,India,East,Female,34,Clothing,20627.11,4036.9,Profitable
+ORD01908,2026-12-09,2026,December,12,Gujarat,India,West,Female,23,Groceries,23660.71,6772.13,Profitable
+ORD01888,2026-12-09,2026,December,12,Karnataka,India,South,Female,58,Electronics,36611.68,-4165.83,Non-Profitable
+ORD01877,2026-12-09,2026,December,12,Punjab,India,North,Female,47,Electronics,23082.38,6185.07,Profitable
+ORD01907,2026-12-10,2026,December,12,Gujarat,India,West,Female,25,Groceries,21057.08,896.34,Profitable
+ORD01886,2026-12-11,2026,December,12,Himachal Pradesh,India,North,Male,18,Clothing,11114.71,-257.22,Non-Profitable
+ORD01898,2026-12-11,2026,December,12,West Bengal,India,East,Female,43,Sports,37375.22,2790.11,Profitable
+ORD01909,2026-12-13,2026,December,12,Goa,India,West,Female,47,Furniture,15755.62,-655.76,Non-Profitable
+ORD01903,2026-12-13,2026,December,12,Jharkhand,India,East,Female,64,Sports,33348.44,-1631.33,Non-Profitable
+ORD01911,2026-12-14,2026,December,12,Madhya Pradesh,India,West,Female,46,Clothing,28855.09,5256.58,Profitable
+ORD01882,2026-12-14,2026,December,12,Uttar Pradesh,India,North,Female,38,Electronics,23841.9,1671.79,Profitable
+ORD01887,2026-12-15,2026,December,12,Karnataka,India,South,Female,65,Furniture,80905.88,25164.44,Profitable
+ORD01899,2026-12-15,2026,December,12,Odisha,India,East,Male,24,Sports,40896.43,3739.83,Profitable
+ORD01905,2026-12-17,2026,December,12,Maharashtra,India,West,Male,26,Home Appliances,45024.09,7416.92,Profitable
+ORD01901,2026-12-18,2026,December,12,Bihar,India,East,Female,50,Home Appliances,35782.2,2768.94,Profitable
+ORD01912,2026-12-18,2026,December,12,Madhya Pradesh,India,West,Male,46,Clothing,26852.76,391.2,Profitable
+ORD01889,2026-12-18,2026,December,12,Tamil Nadu,India,South,Male,39,Electronics,39217.82,-1593.98,Non-Profitable
+ORD01897,2026-12-18,2026,December,12,West Bengal,India,East,Female,44,Groceries,9786.76,516.73,Profitable
+ORD01895,2026-12-19,2026,December,12,Telangana,India,South,Male,56,Home Appliances,59614.52,9947.48,Profitable
+ORD01883,2026-12-20,2026,December,12,Rajasthan,India,North,Male,63,Electronics,21400.32,2346.12,Profitable
+ORD01904,2026-12-22,2026,December,12,Jharkhand,India,East,Male,24,Electronics,28384.98,5276.61,Profitable
+ORD01910,2026-12-23,2026,December,12,Goa,India,West,Female,45,Sports,15683.38,-368.88,Non-Profitable
+ORD01878,2026-12-24,2026,December,12,Punjab,India,North,Female,59,Electronics,29102.87,1955.3,Profitable
+ORD01890,2026-12-24,2026,December,12,Tamil Nadu,India,South,Male,63,Clothing,20713.53,2421.27,Profitable
+ORD01896,2026-12-25,2026,December,12,Telangana,India,South,Male,49,Furniture,39967.59,1447.88,Profitable
+ORD01880,2026-12-26,2026,December,12,Haryana,India,North,Male,24,Home Appliances,16528.71,896.28,Profitable
+ORD01881,2026-12-26,2026,December,12,Uttar Pradesh,India,North,Male,24,Clothing,33706.75,16.63,Profitable
+ORD01893,2026-12-27,2026,December,12,Andhra Pradesh,India,South,Female,44,Groceries,12909.39,1022.68,Profitable
